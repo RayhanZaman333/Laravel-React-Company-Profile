@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Illustrative Commerce workspace screen">
+<defs>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#db2777"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf3fe"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#19396e" flood-opacity=".11"/></filter>
+</defs>
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="url(#bg)" stroke="none" stroke-width="1"/>
+<circle cx="1080" cy="90" r="240" fill="#fb7185" opacity=".11"/>
+<circle cx="170" cy="715" r="180" fill="#db2777" opacity=".065"/>
+<g filter="url(#shadow)">
+<rect x="55" y="43" width="1090" height="668" rx="21" fill="#fff" stroke="none" stroke-width="1"/>
+</g>
+<rect x="55" y="43" width="200" height="668" rx="21" fill="#112a4c" stroke="none" stroke-width="1"/>
+<rect x="237" y="43" width="18" height="668" rx="0" fill="#112a4c" stroke="none" stroke-width="1"/>
+<rect x="79" y="75" width="39" height="39" rx="11" fill="url(#fade)" stroke="none" stroke-width="1"/>
+<text x="98" y="101" font-family="Inter,Arial,sans-serif" font-size="22" fill="#fff" font-weight="800" text-anchor="middle">C</text>
+<text x="133" y="100" font-family="Inter,Arial,sans-serif" font-size="17" fill="#fff" font-weight="800" text-anchor="start">Commerce</text>
+<text x="86" y="163" font-family="Inter,Arial,sans-serif" font-size="11" fill="#91a5c1" font-weight="800" text-anchor="start">WORKSPACE</text>
+<rect x="89" y="184" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="197" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Dashboard</text>
+<rect x="72" y="227" width="164" height="43" rx="11" fill="#23466c" stroke="none" stroke-width="1"/>
+<rect x="89" y="241" width="18" height="18" rx="5" fill="#fb7185" stroke="none" stroke-width="1"/>
+<text x="119" y="254" font-family="Inter,Arial,sans-serif" font-size="15" fill="#fff" font-weight="650" text-anchor="start">Workspace</text>
+<rect x="89" y="298" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="311" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Approvals</text>
+<rect x="89" y="355" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="368" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Analytics</text>
+<rect x="89" y="412" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="425" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Settings</text>
+<line x1="79" y1="596" x2="228" y2="596" stroke="#365371" stroke-width="1"/>
+<rect x="89" y="618" width="31" height="31" rx="9" fill="#4f6983" stroke="none" stroke-width="1"/>
+<text x="134" y="639" font-family="Inter,Arial,sans-serif" font-size="13" fill="#edf6ff" font-weight="700" text-anchor="start">Admin User</text>
+<text x="287" y="96" font-family="Inter,Arial,sans-serif" font-size="25" fill="#122e53" font-weight="800" text-anchor="start">Commerce / Workspace</text>
+<text x="287" y="125" font-family="Inter,Arial,sans-serif" font-size="12" fill="#8498b0" font-weight="500" text-anchor="start">Illustrative interface preview</text>
+<rect x="960" y="75" width="143" height="35" rx="10" fill="#f0f5fa" stroke="none" stroke-width="1"/>
+<text x="1032" y="98" font-family="Inter,Arial,sans-serif" font-size="13" fill="#7188a5" font-weight="500" text-anchor="middle">Search records</text>
+<line x1="277" y1="150" x2="1110" y2="150" stroke="#dbe5f2" stroke-width="2"/>
+<rect x="285" y="176" width="827" height="60" rx="12" fill="#f4f8fd" stroke="none" stroke-width="1"/>
+<text x="311" y="214" font-family="Inter,Arial,sans-serif" font-size="19" fill="#18345b" font-weight="750" text-anchor="start">Commerce records</text>
+<rect x="939" y="189" width="150" height="36" rx="9" fill="url(#fade)" stroke="none" stroke-width="1"/>
+<text x="1014" y="212" font-family="Inter,Arial,sans-serif" font-size="13" fill="#fff" font-weight="700" text-anchor="middle">+ New record</text>
+<rect x="285" y="258" width="827" height="402" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<rect x="303" y="277" width="398" height="41" rx="10" fill="#f6f9fc" stroke="#e1eaf2" stroke-width="1"/>
+<text x="323" y="303" font-family="Inter,Arial,sans-serif" font-size="13" fill="#8297ab" font-weight="500" text-anchor="start">Search by name or reference</text>
+<rect x="913" y="277" width="170" height="41" rx="10" fill="#f0f5fa" stroke="none" stroke-width="1"/>
+<text x="998" y="303" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5a7290" font-weight="650" text-anchor="middle">Filter records</text>
+<rect x="306" y="337" width="785" height="44" rx="8" fill="#f3f7fc" stroke="none" stroke-width="1"/>
+<text x="324" y="365" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7a8eaa" font-weight="800" text-anchor="start">REFERENCE</text>
+<text x="465" y="365" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7a8eaa" font-weight="800" text-anchor="start">ITEM / DESCRIPTION</text>
+<text x="734" y="365" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7a8eaa" font-weight="800" text-anchor="start">OWNER</text>
+<text x="884" y="365" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7a8eaa" font-weight="800" text-anchor="start">STATUS</text>
+<text x="991" y="365" font-family="Inter,Arial,sans-serif" font-size="11" fill="#7a8eaa" font-weight="800" text-anchor="start">UPDATED</text>
+<text x="324" y="405" font-family="Inter,Arial,sans-serif" font-size="13" fill="#55749b" font-weight="650" text-anchor="start">#1001</text>
+<text x="465" y="405" font-family="Inter,Arial,sans-serif" font-size="13" fill="#183f67" font-weight="700" text-anchor="start">Product Catalog</text>
+<text x="734" y="405" font-family="Inter,Arial,sans-serif" font-size="12" fill="#617d99" font-weight="500" text-anchor="start">Operations</text>
+<rect x="872" y="385" width="89" height="27" rx="13" fill="#e8f8ee" stroke="none" stroke-width="1"/>
+<text x="917" y="403" font-family="Inter,Arial,sans-serif" font-size="11" fill="#139b63" font-weight="700" text-anchor="middle">Approved</text>
+<text x="991" y="405" font-family="Inter,Arial,sans-serif" font-size="12" fill="#7691a8" font-weight="500" text-anchor="start">Dec 4</text>
+<rect x="308" y="427" width="778" height="45" rx="8" fill="#fafcff" stroke="none" stroke-width="1"/>
+<text x="324" y="453" font-family="Inter,Arial,sans-serif" font-size="13" fill="#55749b" font-weight="650" text-anchor="start">#1002</text>
+<text x="465" y="453" font-family="Inter,Arial,sans-serif" font-size="13" fill="#183f67" font-weight="700" text-anchor="start">Search &amp; Filtering</text>
+<text x="734" y="453" font-family="Inter,Arial,sans-serif" font-size="12" fill="#617d99" font-weight="500" text-anchor="start">Admin</text>
+<rect x="872" y="433" width="89" height="27" rx="13" fill="#e8efff" stroke="none" stroke-width="1"/>
+<text x="917" y="451" font-family="Inter,Arial,sans-serif" font-size="11" fill="#4c6fcd" font-weight="700" text-anchor="middle">In review</text>
+<text x="991" y="453" font-family="Inter,Arial,sans-serif" font-size="12" fill="#7691a8" font-weight="500" text-anchor="start">Dec 5</text>
+<text x="324" y="501" font-family="Inter,Arial,sans-serif" font-size="13" fill="#55749b" font-weight="650" text-anchor="start">#1003</text>
+<text x="465" y="501" font-family="Inter,Arial,sans-serif" font-size="13" fill="#183f67" font-weight="700" text-anchor="start">Cart &amp; Checkout</text>
+<text x="734" y="501" font-family="Inter,Arial,sans-serif" font-size="12" fill="#617d99" font-weight="500" text-anchor="start">Finance</text>
+<rect x="872" y="481" width="89" height="27" rx="13" fill="#e8f8ee" stroke="none" stroke-width="1"/>
+<text x="917" y="499" font-family="Inter,Arial,sans-serif" font-size="11" fill="#139b63" font-weight="700" text-anchor="middle">Approved</text>
+<text x="991" y="501" font-family="Inter,Arial,sans-serif" font-size="12" fill="#7691a8" font-weight="500" text-anchor="start">Dec 6</text>
+<rect x="308" y="523" width="778" height="45" rx="8" fill="#fafcff" stroke="none" stroke-width="1"/>
+<text x="324" y="549" font-family="Inter,Arial,sans-serif" font-size="13" fill="#55749b" font-weight="650" text-anchor="start">#1004</text>
+<text x="465" y="549" font-family="Inter,Arial,sans-serif" font-size="13" fill="#183f67" font-weight="700" text-anchor="start">Order Operations</text>
+<text x="734" y="549" font-family="Inter,Arial,sans-serif" font-size="12" fill="#617d99" font-weight="500" text-anchor="start">Team</text>
+<rect x="872" y="529" width="89" height="27" rx="13" fill="#e8efff" stroke="none" stroke-width="1"/>
+<text x="917" y="547" font-family="Inter,Arial,sans-serif" font-size="11" fill="#4c6fcd" font-weight="700" text-anchor="middle">In review</text>
+<text x="991" y="549" font-family="Inter,Arial,sans-serif" font-size="12" fill="#7691a8" font-weight="500" text-anchor="start">Dec 7</text>
+<text x="324" y="597" font-family="Inter,Arial,sans-serif" font-size="13" fill="#55749b" font-weight="650" text-anchor="start">#1005</text>
+<text x="465" y="597" font-family="Inter,Arial,sans-serif" font-size="13" fill="#183f67" font-weight="700" text-anchor="start">Campaigns &amp; Coupons</text>
+<text x="734" y="597" font-family="Inter,Arial,sans-serif" font-size="12" fill="#617d99" font-weight="500" text-anchor="start">Manager</text>
+<rect x="872" y="577" width="89" height="27" rx="13" fill="#e8f8ee" stroke="none" stroke-width="1"/>
+<text x="917" y="595" font-family="Inter,Arial,sans-serif" font-size="11" fill="#139b63" font-weight="700" text-anchor="middle">Approved</text>
+<text x="991" y="597" font-family="Inter,Arial,sans-serif" font-size="12" fill="#7691a8" font-weight="500" text-anchor="start">Dec 8</text>
+</svg>

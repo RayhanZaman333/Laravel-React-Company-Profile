@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Illustrative Inventory overview screen">
+<defs>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf3fe"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#19396e" flood-opacity=".11"/></filter>
+</defs>
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="url(#bg)" stroke="none" stroke-width="1"/>
+<circle cx="1080" cy="90" r="240" fill="#34d399" opacity=".11"/>
+<circle cx="170" cy="715" r="180" fill="#059669" opacity=".065"/>
+<g filter="url(#shadow)">
+<rect x="55" y="43" width="1090" height="668" rx="21" fill="#fff" stroke="none" stroke-width="1"/>
+</g>
+<rect x="55" y="43" width="200" height="668" rx="21" fill="#112a4c" stroke="none" stroke-width="1"/>
+<rect x="237" y="43" width="18" height="668" rx="0" fill="#112a4c" stroke="none" stroke-width="1"/>
+<rect x="79" y="75" width="39" height="39" rx="11" fill="url(#fade)" stroke="none" stroke-width="1"/>
+<text x="98" y="101" font-family="Inter,Arial,sans-serif" font-size="22" fill="#fff" font-weight="800" text-anchor="middle">I</text>
+<text x="133" y="100" font-family="Inter,Arial,sans-serif" font-size="17" fill="#fff" font-weight="800" text-anchor="start">Inventory</text>
+<text x="86" y="163" font-family="Inter,Arial,sans-serif" font-size="11" fill="#91a5c1" font-weight="800" text-anchor="start">WORKSPACE</text>
+<rect x="72" y="170" width="164" height="43" rx="11" fill="#23466c" stroke="none" stroke-width="1"/>
+<rect x="89" y="184" width="18" height="18" rx="5" fill="#34d399" stroke="none" stroke-width="1"/>
+<text x="119" y="197" font-family="Inter,Arial,sans-serif" font-size="15" fill="#fff" font-weight="650" text-anchor="start">Dashboard</text>
+<rect x="89" y="241" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="254" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Workspace</text>
+<rect x="89" y="298" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="311" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Approvals</text>
+<rect x="89" y="355" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="368" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Analytics</text>
+<rect x="89" y="412" width="18" height="18" rx="5" fill="#557391" stroke="none" stroke-width="1"/>
+<text x="119" y="425" font-family="Inter,Arial,sans-serif" font-size="15" fill="#c5d3e8" font-weight="450" text-anchor="start">Settings</text>
+<line x1="79" y1="596" x2="228" y2="596" stroke="#365371" stroke-width="1"/>
+<rect x="89" y="618" width="31" height="31" rx="9" fill="#4f6983" stroke="none" stroke-width="1"/>
+<text x="134" y="639" font-family="Inter,Arial,sans-serif" font-size="13" fill="#edf6ff" font-weight="700" text-anchor="start">Admin User</text>
+<text x="287" y="96" font-family="Inter,Arial,sans-serif" font-size="25" fill="#122e53" font-weight="800" text-anchor="start">Inventory / Overview</text>
+<text x="287" y="125" font-family="Inter,Arial,sans-serif" font-size="12" fill="#8498b0" font-weight="500" text-anchor="start">Illustrative interface preview</text>
+<rect x="960" y="75" width="143" height="35" rx="10" fill="#f0f5fa" stroke="none" stroke-width="1"/>
+<text x="1032" y="98" font-family="Inter,Arial,sans-serif" font-size="13" fill="#7188a5" font-weight="500" text-anchor="middle">Search records</text>
+<line x1="277" y1="150" x2="1110" y2="150" stroke="#dbe5f2" stroke-width="2"/>
+<rect x="285" y="177" width="187" height="112" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<rect x="302" y="196" width="32" height="32" rx="9" fill="#e9efff" stroke="none" stroke-width="1"/>
+<text x="344" y="216" font-family="Inter,Arial,sans-serif" font-size="12" fill="#6e829c" font-weight="650" text-anchor="start">Open items</text>
+<text x="303" y="269" font-family="Inter,Arial,sans-serif" font-size="31" fill="#18345b" font-weight="800" text-anchor="start">18</text>
+<rect x="490" y="177" width="187" height="112" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<rect x="507" y="196" width="32" height="32" rx="9" fill="#e7fbf4" stroke="none" stroke-width="1"/>
+<text x="549" y="216" font-family="Inter,Arial,sans-serif" font-size="12" fill="#6e829c" font-weight="650" text-anchor="start">Team activity</text>
+<text x="508" y="269" font-family="Inter,Arial,sans-serif" font-size="31" fill="#18345b" font-weight="800" text-anchor="start">1,248</text>
+<rect x="695" y="177" width="187" height="112" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<rect x="712" y="196" width="32" height="32" rx="9" fill="#e9efff" stroke="none" stroke-width="1"/>
+<text x="754" y="216" font-family="Inter,Arial,sans-serif" font-size="12" fill="#6e829c" font-weight="650" text-anchor="start">Pending reviews</text>
+<text x="713" y="269" font-family="Inter,Arial,sans-serif" font-size="31" fill="#18345b" font-weight="800" text-anchor="start">124</text>
+<rect x="900" y="177" width="187" height="112" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<rect x="917" y="196" width="32" height="32" rx="9" fill="#e7fbf4" stroke="none" stroke-width="1"/>
+<text x="959" y="216" font-family="Inter,Arial,sans-serif" font-size="12" fill="#6e829c" font-weight="650" text-anchor="start">Active records</text>
+<text x="918" y="269" font-family="Inter,Arial,sans-serif" font-size="31" fill="#18345b" font-weight="800" text-anchor="start">36</text>
+<rect x="285" y="315" width="533" height="343" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<text x="307" y="348" font-family="Inter,Arial,sans-serif" font-size="19" fill="#1b3558" font-weight="800" text-anchor="start">Performance overview</text>
+<text x="307" y="373" font-family="Inter,Arial,sans-serif" font-size="12" fill="#879bb3" font-weight="500" text-anchor="start">Sample reporting periods</text>
+<line x1="316" y1="407" x2="780" y2="407" stroke="#edf2f8" stroke-width="1"/>
+<line x1="316" y1="447" x2="780" y2="447" stroke="#edf2f8" stroke-width="1"/>
+<line x1="316" y1="487" x2="780" y2="487" stroke="#edf2f8" stroke-width="1"/>
+<line x1="316" y1="527" x2="780" y2="527" stroke="#edf2f8" stroke-width="1"/>
+<line x1="316" y1="567" x2="780" y2="567" stroke="#edf2f8" stroke-width="1"/>
+<line x1="316" y1="607" x2="780" y2="607" stroke="#edf2f8" stroke-width="1"/>
+<polyline points="329,559 402,523 473,539 545,444 620,449 692,406 777,374" fill="none" stroke="#059669" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="329" cy="559" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<circle cx="402" cy="523" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<circle cx="473" cy="539" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<circle cx="545" cy="444" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<circle cx="620" cy="449" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<circle cx="692" cy="406" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<circle cx="777" cy="374" r="5" fill="#fff" stroke="#059669" stroke-width="3"/>
+<rect x="841" y="315" width="271" height="343" rx="14" fill="#fff" stroke="#e2eaf4" stroke-width="1"/>
+<text x="863" y="349" font-family="Inter,Arial,sans-serif" font-size="18" fill="#1b3558" font-weight="800" text-anchor="start">Recent activity</text>
+<rect x="862" y="383" width="32" height="32" rx="9" fill="#34d399" stroke="none" stroke-width="1"/>
+<text x="908" y="396" font-family="Inter,Arial,sans-serif" font-size="13" fill="#23415f" font-weight="700" text-anchor="start">Record reviewed</text>
+<text x="908" y="414" font-family="Inter,Arial,sans-serif" font-size="11" fill="#879ab2" font-weight="500" text-anchor="start">Today</text>
+<rect x="862" y="444" width="32" height="32" rx="9" fill="#e5edf8" stroke="none" stroke-width="1"/>
+<text x="908" y="457" font-family="Inter,Arial,sans-serif" font-size="13" fill="#23415f" font-weight="700" text-anchor="start">New task assigned</text>
+<text x="908" y="475" font-family="Inter,Arial,sans-serif" font-size="11" fill="#879ab2" font-weight="500" text-anchor="start">Today</text>
+<rect x="862" y="505" width="32" height="32" rx="9" fill="#e5edf8" stroke="none" stroke-width="1"/>
+<text x="908" y="518" font-family="Inter,Arial,sans-serif" font-size="13" fill="#23415f" font-weight="700" text-anchor="start">Update submitted</text>
+<text x="908" y="536" font-family="Inter,Arial,sans-serif" font-size="11" fill="#879ab2" font-weight="500" text-anchor="start">This week</text>
+<rect x="862" y="566" width="32" height="32" rx="9" fill="#e5edf8" stroke="none" stroke-width="1"/>
+<text x="908" y="579" font-family="Inter,Arial,sans-serif" font-size="13" fill="#23415f" font-weight="700" text-anchor="start">Status changed</text>
+<text x="908" y="597" font-family="Inter,Arial,sans-serif" font-size="11" fill="#879ab2" font-weight="500" text-anchor="start">This week</text>
+</svg>

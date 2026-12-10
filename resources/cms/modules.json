@@ -1,0 +1,1394 @@
+{
+  "roles": {
+    "model": "Role",
+    "label": "Roles",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "slug": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false
+  },
+  "permissions": {
+    "model": "Permission",
+    "label": "Permissions",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false
+  },
+  "role_permissions": {
+    "model": "RolePermission",
+    "label": "Assign Permissions",
+    "fields": {
+      "role_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "roles",
+        "required": true
+      },
+      "permission_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "permissions",
+        "required": true
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false
+  },
+  "users": {
+    "model": "User",
+    "label": "Users",
+    "fields": {
+      "fullname": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "username": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true
+      },
+      "email": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "email": true
+      },
+      "mobile": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true
+      },
+      "role_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "roles",
+        "required": true
+      },
+      "password": {
+        "type": "string",
+        "default": "",
+        "password": true
+      },
+      "address": {
+        "type": "text",
+        "default": ""
+      },
+      "picture": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "must_change_password": {
+        "type": "bool",
+        "default": true
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false
+  },
+  "modules": {
+    "model": "CmsModule",
+    "label": "Module Registry",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "module_key": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true
+      },
+      "model_name": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "database_table": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "dynamic_module": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false
+  },
+  "hero_sliders": {
+    "model": "HeroSlider",
+    "label": "Hero Slider",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "eyebrow": {
+        "type": "string",
+        "default": ""
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "button_title": {
+        "type": "string",
+        "default": ""
+      },
+      "link_type": {
+        "type": "string",
+        "default": "page",
+        "options": [
+          "page",
+          "url",
+          "file"
+        ]
+      },
+      "link_page": {
+        "type": "string",
+        "default": ""
+      },
+      "link_url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "link_file": {
+        "type": "string",
+        "default": "",
+        "upload": "file"
+      },
+      "secondary_title": {
+        "type": "string",
+        "default": "View All Services"
+      },
+      "secondary_type": {
+        "type": "string",
+        "default": "page",
+        "options": [
+          "page",
+          "url",
+          "file"
+        ]
+      },
+      "secondary_page": {
+        "type": "string",
+        "default": "services"
+      },
+      "secondary_url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "secondary_file": {
+        "type": "string",
+        "default": "",
+        "upload": "file"
+      },
+      "proof": {
+        "type": "json",
+        "default": [
+          "Discover & Plan",
+          "Design & Build",
+          "Launch & Improve"
+        ]
+      },
+      "show_eyebrow": {
+        "type": "bool",
+        "default": true
+      },
+      "show_description": {
+        "type": "bool",
+        "default": true
+      },
+      "show_button": {
+        "type": "bool",
+        "default": true
+      },
+      "show_secondary": {
+        "type": "bool",
+        "default": true
+      },
+      "show_proof": {
+        "type": "bool",
+        "default": true
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "certificates": {
+    "model": "CompanyCertificate",
+    "label": "Company Certificates",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "file": {
+        "type": "string",
+        "default": "",
+        "upload": "file"
+      },
+      "issuer": {
+        "type": "string",
+        "default": ""
+      },
+      "issued_on": {
+        "type": "string",
+        "default": ""
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "document_folders": {
+    "model": "DocumentFolder",
+    "label": "Document Folders",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "slug": true
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "documents": {
+    "model": "Document",
+    "label": "Documents",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "folder_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "document_folders"
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "file": {
+        "type": "string",
+        "default": "",
+        "upload": "file"
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "clients": {
+    "model": "Client",
+    "label": "Clients",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "team_members": {
+    "model": "TeamMember",
+    "label": "Team Members",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "designation": {
+        "type": "string",
+        "default": ""
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "socials": {
+        "type": "json",
+        "default": []
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "sectors": {
+    "model": "Sector",
+    "label": "Client Industries",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "icon": {
+        "type": "string",
+        "default": ""
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "services": {
+    "model": "Service",
+    "label": "Services",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "slug": true
+      },
+      "short": {
+        "type": "text",
+        "default": ""
+      },
+      "icon": {
+        "type": "string",
+        "default": "bi-boxes"
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "banner": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "kicker": {
+        "type": "string",
+        "default": ""
+      },
+      "intro": {
+        "type": "text",
+        "default": ""
+      },
+      "focus": {
+        "type": "json",
+        "default": []
+      },
+      "usecases": {
+        "type": "json",
+        "default": []
+      },
+      "process": {
+        "type": "json",
+        "default": []
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "projects": {
+    "model": "Project",
+    "label": "Projects",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "slug": true
+      },
+      "short": {
+        "type": "string",
+        "default": ""
+      },
+      "label": {
+        "type": "string",
+        "default": ""
+      },
+      "category": {
+        "type": "string",
+        "default": "business"
+      },
+      "icon": {
+        "type": "string",
+        "default": "bi-boxes"
+      },
+      "accent": {
+        "type": "string",
+        "default": "#2563eb"
+      },
+      "accent2": {
+        "type": "string",
+        "default": "#0ea5e9"
+      },
+      "tagline": {
+        "type": "text",
+        "default": ""
+      },
+      "summary": {
+        "type": "text",
+        "default": ""
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "audience": {
+        "type": "string",
+        "default": ""
+      },
+      "outcomes": {
+        "type": "json",
+        "default": []
+      },
+      "stories": {
+        "type": "json",
+        "default": []
+      },
+      "technologies": {
+        "type": "json",
+        "default": {}
+      },
+      "process": {
+        "type": "json",
+        "default": []
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "illustrative": {
+        "type": "bool",
+        "default": true
+      },
+      "client_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "clients"
+      },
+      "url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "service_ids": {
+        "type": "json",
+        "default": [],
+        "multi": "services"
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "project_images": {
+    "model": "ProjectImage",
+    "label": "Project Images",
+    "fields": {
+      "project_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "projects",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "project_features": {
+    "model": "ProjectFeature",
+    "label": "Project Features",
+    "fields": {
+      "project_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "projects",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "icon": {
+        "type": "string",
+        "default": "bi-check-circle"
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "pages": {
+    "model": "Page",
+    "label": "Pages",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "slug": true
+      },
+      "template": {
+        "type": "string",
+        "default": "custom",
+        "options": [
+          "custom",
+          "home",
+          "about",
+          "services",
+          "projects",
+          "clients",
+          "contact",
+          "privacy",
+          "terms",
+          "sitemap",
+          "service-detail",
+          "project-detail"
+        ]
+      },
+      "eyebrow": {
+        "type": "string",
+        "default": ""
+      },
+      "heading": {
+        "type": "string",
+        "default": ""
+      },
+      "summary": {
+        "type": "text",
+        "default": ""
+      },
+      "banner": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "show_breadcrumb": {
+        "type": "bool",
+        "default": true
+      },
+      "show_title": {
+        "type": "bool",
+        "default": true
+      },
+      "show_summary": {
+        "type": "bool",
+        "default": true
+      },
+      "button_title": {
+        "type": "string",
+        "default": ""
+      },
+      "link_type": {
+        "type": "string",
+        "default": "page",
+        "options": [
+          "page",
+          "url",
+          "file"
+        ]
+      },
+      "link_page": {
+        "type": "string",
+        "default": ""
+      },
+      "link_url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "link_file": {
+        "type": "string",
+        "default": "",
+        "upload": "file"
+      },
+      "show_button": {
+        "type": "bool",
+        "default": false
+      },
+      "seo_title": {
+        "type": "string",
+        "default": ""
+      },
+      "seo_description": {
+        "type": "text",
+        "default": ""
+      },
+      "noindex": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "page_sections": {
+    "model": "PageSection",
+    "label": "Page Sections",
+    "fields": {
+      "page_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "pages",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "subtitle": {
+        "type": "string",
+        "default": ""
+      },
+      "section_type": {
+        "type": "string",
+        "default": "custom",
+        "section": true
+      },
+      "content_type": {
+        "type": "string",
+        "default": "custom",
+        "options": [
+          "template",
+          "static",
+          "dynamic",
+          "custom"
+        ]
+      },
+      "html": {
+        "type": "longtext",
+        "default": "",
+        "rich": true
+      },
+      "dynamic_module_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "modules"
+      },
+      "conditions": {
+        "type": "json",
+        "default": [],
+        "builder": "conditions"
+      },
+      "sorts": {
+        "type": "json",
+        "default": [],
+        "builder": "sorts"
+      },
+      "limit_count": {
+        "type": "integer",
+        "default": null
+      },
+      "mapping": {
+        "type": "json",
+        "default": {},
+        "builder": "mapping"
+      },
+      "styles": {
+        "type": "json",
+        "default": {},
+        "builder": "styles"
+      },
+      "show_heading": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      },
+      "elements": {
+        "type": "json",
+        "default": [],
+        "builder": "elements"
+      },
+      "item_selector": {
+        "type": "string",
+        "default": ""
+      },
+      "bindings": {
+        "type": "json",
+        "default": [],
+        "builder": "bindings"
+      }
+    },
+    "public": true
+  },
+  "website_menus": {
+    "model": "WebsiteMenu",
+    "label": "Website Menu",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "parent_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "website_menus"
+      },
+      "link_type": {
+        "type": "string",
+        "default": "page",
+        "options": [
+          "page",
+          "url",
+          "file",
+          "mega"
+        ]
+      },
+      "link_page": {
+        "type": "string",
+        "default": ""
+      },
+      "link_url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "link_file": {
+        "type": "string",
+        "default": "",
+        "upload": "file"
+      },
+      "icon": {
+        "type": "string",
+        "default": ""
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "website_settings": {
+    "model": "WebsiteSetting",
+    "label": "Website Settings",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slogan": {
+        "type": "string",
+        "default": ""
+      },
+      "logo": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "favicon": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "phones": {
+        "type": "json",
+        "default": []
+      },
+      "emails": {
+        "type": "json",
+        "default": []
+      },
+      "socials": {
+        "type": "json",
+        "default": []
+      },
+      "address": {
+        "type": "text",
+        "default": ""
+      },
+      "map_location": {
+        "type": "text",
+        "default": ""
+      },
+      "site_url": {
+        "type": "string",
+        "default": "https://tsebd.com/",
+        "url": true
+      },
+      "seo_description": {
+        "type": "text",
+        "default": ""
+      },
+      "notification_email": {
+        "type": "string",
+        "default": "",
+        "email": true
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "singleton": true
+  },
+  "layout_settings": {
+    "model": "LayoutSetting",
+    "label": "Layout Settings",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "header": {
+        "type": "json",
+        "default": {}
+      },
+      "footer": {
+        "type": "json",
+        "default": {}
+      },
+      "menu": {
+        "type": "json",
+        "default": {}
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "singleton": true
+  },
+  "chat_categories": {
+    "model": "ChatCategory",
+    "label": "Chat Categories",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "chat_questions": {
+    "model": "ChatQuestion",
+    "label": "Chat Questions & Answers",
+    "fields": {
+      "category_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "chat_categories"
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "answer": {
+        "type": "text",
+        "default": "",
+        "required": true
+      },
+      "keywords": {
+        "type": "json",
+        "default": []
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "chat_conversations": {
+    "model": "ChatConversation",
+    "label": "Chat Inbox",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": ""
+      },
+      "visitor_hash": {
+        "type": "string",
+        "default": ""
+      },
+      "state": {
+        "type": "string",
+        "default": "open",
+        "options": [
+          "open",
+          "closed"
+        ]
+      },
+      "last_message_at": {
+        "type": "string",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "readonly": true
+  },
+  "chat_messages": {
+    "model": "ChatMessage",
+    "label": "Chat Messages",
+    "fields": {
+      "conversation_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "chat_conversations",
+        "required": true
+      },
+      "sender": {
+        "type": "string",
+        "default": "visitor",
+        "options": [
+          "visitor",
+          "bot",
+          "staff"
+        ]
+      },
+      "body": {
+        "type": "text",
+        "default": "",
+        "required": true
+      },
+      "user_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "users"
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "readonly": true
+  },
+  "enquiries": {
+    "model": "Enquiry",
+    "label": "Enquiries",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": ""
+      },
+      "email": {
+        "type": "string",
+        "default": ""
+      },
+      "company": {
+        "type": "string",
+        "default": ""
+      },
+      "service": {
+        "type": "string",
+        "default": ""
+      },
+      "message": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "readonly": true
+  },
+  "login_logs": {
+    "model": "LoginLog",
+    "label": "Login Reports",
+    "fields": {
+      "event": {
+        "type": "string",
+        "default": ""
+      },
+      "identifier": {
+        "type": "string",
+        "default": ""
+      },
+      "user_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "users"
+      },
+      "ip": {
+        "type": "string",
+        "default": ""
+      },
+      "device": {
+        "type": "text",
+        "default": ""
+      },
+      "occurred_at": {
+        "type": "string",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "readonly": true
+  },
+  "page_views": {
+    "model": "PageView",
+    "label": "Page Views",
+    "fields": {
+      "path": {
+        "type": "string",
+        "default": ""
+      },
+      "day": {
+        "type": "string",
+        "default": ""
+      },
+      "views": {
+        "type": "integer",
+        "default": 0
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": false,
+    "readonly": true
+  }
+}

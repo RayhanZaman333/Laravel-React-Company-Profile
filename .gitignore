@@ -1,0 +1,9 @@
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+/.env
+/storage/logs/*.log
+/storage/app/private/*.sql
+/bootstrap/cache/*.php

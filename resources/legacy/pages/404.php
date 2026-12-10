@@ -1,0 +1,1 @@
+<main id="main-content" class="error-page"><div class="container text-center"><div class="error-number">404</div><h1>That page isn't here.</h1><p>The page may have moved or the address may be incorrect.</p><a class="btn btn-primary-tse" href="<?= tse_page() ?>">Back to Home <i class="bi bi-arrow-right"></i></a></div></main>

@@ -1,0 +1,12 @@
+<?php $h=tse_layout('header');$m=tse_layout('menu'); if($h['show_navbar']??true): ?>
+<header class="site-header header-overlay" id="site-header"><div class="container tse-nav-wrap">
+<?php if($h['show_logo']??true): ?><a class="site-brand" href="<?= tse_page() ?>" aria-label="<?= tse_e(tse_name()) ?> home"><img src="<?= tse_image(tse_setting('logo')) ?>" width="246" height="128" alt="<?= tse_e(tse_name()) ?>" fetchpriority="high"></a><?php endif; ?>
+<button class="nav-toggle" type="button" id="menu-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+<nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+<?php foreach($CMS_MENUS as $item): if($item['parent_id'])continue;[$href,$target]=tse_link($item);$active=$pageKey===$item['link_page'];if($item['link_type']==='mega'): ?>
+<div class="tse-mega-wrap <?= $active?'active':'' ?>" id="services-nav"><button type="button" class="tse-mega-trigger" id="services-toggle" aria-controls="services-mega" aria-expanded="false"><?= tse_e($item['title']) ?> <i class="bi bi-chevron-down"></i></button><div class="tse-mega-menu" id="services-mega"><div class="tse-mega-intro"><span class="tse-mega-eyebrow"><?= tse_e($m['mega_eyebrow']??'') ?></span><h2><?= tse_e($m['mega_title']??'') ?></h2><p><?= tse_e($m['mega_description']??'') ?></p><a href="<?= tse_e($href) ?>" class="tse-mega-all"><?= tse_e($m['mega_link_title']??'View all') ?> <i class="bi bi-arrow-up-right"></i></a></div><div class="tse-mega-links">
+<?php foreach($CMS_MENUS as $child):if($child['parent_id']!=$item['id'])continue;[$ch,$ct]=tse_link($child); ?><a class="tse-mega-item" href="<?= tse_e($ch) ?>"<?= $ct ?>><span class="tse-mega-icon"><i class="bi <?= tse_e($child['icon']) ?>"></i></span><span><strong><?= tse_e($child['title']) ?></strong><small><?= tse_e($child['description']) ?></small></span><i class="bi bi-arrow-up-right"></i></a><?php endforeach; ?>
+</div></div></div>
+<?php else: ?><a href="<?= tse_e($href) ?>"<?= $target ?> class="<?= $active?'active':'' ?>" <?= $active?'aria-current="page"':'' ?>><?= tse_e($item['title']) ?></a><?php endif;endforeach; ?>
+<?php if($h['show_cta']??true): ?><a class="nav-cta" href="<?= tse_page($h['cta_page']??'contact') ?>"><?= tse_e($h['cta_title']??"Let's Talk") ?> <i class="bi bi-arrow-up-right"></i></a><?php endif; ?>
+</nav></div></header><?php endif; ?>
