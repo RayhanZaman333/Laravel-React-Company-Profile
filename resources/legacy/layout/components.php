@@ -58,3 +58,7 @@ function tse_cta(string $title,string $desc): void { ?>
 <?php }
 
 function tse_social_links(): array {return array_values(array_filter(tse_setting('socials',[]),fn($s)=>is_array($s)&&count($s)>=3&&\App\Support\Content::safeLink($s[2])));}
+
+function tse_news_card(array $n,bool $featured=false):void { ?>
+<article class="v2-news-card <?= $featured?'v2-featured-news':'' ?> reveal"><a class="v2-news-image" href="<?= tse_page('news/'.$n['slug']) ?>"><img src="<?= tse_image($n['image']) ?>" alt="<?= tse_e($n['title']) ?>" loading="lazy"><span class="v2-news-arrow"><i class="bi bi-arrow-up-right"></i></span></a><div class="v2-news-copy"><div class="v2-news-meta"><span class="v2-news-category"><?= tse_e($n['category']) ?></span><time datetime="<?= tse_e($n['published_on']) ?>"><?= tse_e(date('M d, Y',strtotime($n['published_on']))) ?></time></div><h3><a href="<?= tse_page('news/'.$n['slug']) ?>"><?= tse_e($n['title']) ?></a></h3><p><?= tse_e($n['excerpt']) ?></p><div class="v2-tags"><?php foreach($n['tags']??[] as $tag): ?><span><?= tse_e($tag) ?></span><?php endforeach; ?></div><a class="inline-link mt-auto" href="<?= tse_page('news/'.$n['slug']) ?>">Read full article <i class="bi bi-arrow-right"></i></a></div></article>
+<?php }

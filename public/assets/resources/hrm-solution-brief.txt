@@ -1,0 +1,30 @@
+THE SOFTWARE ENGINEERS LTD. | SOLUTION BRIEF
+HRM & Payroll
+=======================================================
+
+Simplify employee records, attendance, leave, payroll and performance workflows.
+
+A structured HRM platform gives people teams more time to support employees instead of moving information between files. Employee records, attendance rules and payroll processes can be connected with clear access controls.
+
+CORE MODULES
+- Employee Profiles: Maintain structured employee, department and employment records.
+- Attendance & Shifts: Capture time records, schedules and exception handling.
+- Leave Management: Route leave applications through configurable approval steps.
+- Payroll & Benefits: Prepare salary components, allowances, deductions and payslips.
+- Performance Reviews: Coordinate goals, assessments and review cycles.
+- Employee Self-Service: Give employees secure access to requests and personal information.
+
+OUTCOMES TO EVALUATE
+- Attendance accuracy: Review missing punches, shift exceptions and approved corrections.
+- Payroll readiness: Check approved attendance, deductions and salary inputs before payroll.
+- Leave utilization: Compare available leave and planned absences by team.
+- Workforce visibility: Review staffing levels and employee movement over time.
+
+REFERENCE TECHNOLOGY OPTIONS
+Frontend: Vue / React, TypeScript, Responsive UI
+Backend: Laravel / PHP, REST APIs, Scheduled jobs
+Data: MySQL / PostgreSQL, Audit logs, Encrypted backups
+Integration: Biometric devices, Email / SMS APIs, Payroll export
+
+Note: this is an illustrative solution overview, not a verified delivered-project specification, client reference or performance guarantee. Final scope and architecture depend on assessment.
+https://tsebd.com/

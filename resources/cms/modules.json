@@ -705,6 +705,20 @@
       "status": {
         "type": "bool",
         "default": true
+      },
+      "demo_video_url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "demo_video_file": {
+        "type": "string",
+        "default": "",
+        "upload": "video"
+      },
+      "demo_video_title": {
+        "type": "string",
+        "default": "Project demonstration"
       }
     },
     "public": true
@@ -774,6 +788,11 @@
       "status": {
         "type": "bool",
         "default": true
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
       }
     },
     "public": true
@@ -809,7 +828,9 @@
           "terms",
           "sitemap",
           "service-detail",
-          "project-detail"
+          "project-detail",
+          "news",
+          "news-detail"
         ]
       },
       "eyebrow": {
@@ -1113,6 +1134,14 @@
       "status": {
         "type": "bool",
         "default": true
+      },
+      "whatsapp_number": {
+        "type": "string",
+        "default": ""
+      },
+      "whatsapp_message": {
+        "type": "text",
+        "default": "Hello TSE, I would like to discuss a software solution for my business."
       }
     },
     "public": false,
@@ -1390,5 +1419,277 @@
     },
     "public": false,
     "readonly": true
+  },
+  "news": {
+    "model": "News",
+    "label": "News & Insights",
+    "fields": {
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "slug": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "unique": true,
+        "slug": true
+      },
+      "category": {
+        "type": "string",
+        "default": "Technology Insight",
+        "options": [
+          "Technology Insight",
+          "Agreement Signing",
+          "MoU Signing",
+          "Project Handover",
+          "Company News",
+          "Event"
+        ]
+      },
+      "excerpt": {
+        "type": "text",
+        "default": ""
+      },
+      "description": {
+        "type": "longtext",
+        "default": "",
+        "rich": true
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "tags": {
+        "type": "json",
+        "default": []
+      },
+      "published_on": {
+        "type": "string",
+        "default": "",
+        "required": true,
+        "date": true
+      },
+      "image_credit": {
+        "type": "string",
+        "default": ""
+      },
+      "is_featured": {
+        "type": "bool",
+        "default": false
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "news_images": {
+    "model": "NewsImage",
+    "label": "News Event Images",
+    "fields": {
+      "news_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "news",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "project_capabilities": {
+    "model": "ProjectCapability",
+    "label": "Project Advanced Capabilities",
+    "fields": {
+      "project_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "projects",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "image": {
+        "type": "string",
+        "default": "",
+        "upload": "image"
+      },
+      "icon": {
+        "type": "string",
+        "default": "bi-lightning-charge"
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "project_insights": {
+    "model": "ProjectInsight",
+    "label": "Project Analytical Insights",
+    "fields": {
+      "project_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "projects",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "indicator": {
+        "type": "string",
+        "default": ""
+      },
+      "icon": {
+        "type": "string",
+        "default": "bi-graph-up"
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "project_clients": {
+    "model": "ProjectClient",
+    "label": "Project Client Deployments",
+    "fields": {
+      "project_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "projects",
+        "required": true
+      },
+      "client_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "clients",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
+  },
+  "project_resources": {
+    "model": "ProjectResource",
+    "label": "Project Resources",
+    "fields": {
+      "project_id": {
+        "type": "integer",
+        "default": null,
+        "ref": "projects",
+        "required": true
+      },
+      "title": {
+        "type": "string",
+        "default": "",
+        "required": true
+      },
+      "description": {
+        "type": "text",
+        "default": ""
+      },
+      "kind": {
+        "type": "string",
+        "default": "Brochure",
+        "options": [
+          "Brochure",
+          "Datasheet",
+          "Whitepaper",
+          "User Guide",
+          "Other"
+        ]
+      },
+      "file": {
+        "type": "string",
+        "default": "",
+        "upload": "file",
+        "url": true
+      },
+      "url": {
+        "type": "string",
+        "default": "",
+        "url": true
+      },
+      "order_no": {
+        "type": "integer",
+        "default": 1
+      },
+      "status": {
+        "type": "bool",
+        "default": true
+      }
+    },
+    "public": true
   }
 }

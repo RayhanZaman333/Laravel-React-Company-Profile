@@ -1,0 +1,30 @@
+THE SOFTWARE ENGINEERS LTD. | SOLUTION BRIEF
+Accounting & Finance
+=======================================================
+
+Support bookkeeping, receivables, payables, expenses and finance reporting.
+
+An accounting system brings routine financial activity into a consistent framework. Structured ledgers, approval processes and reporting views help teams work with clearer records and stronger financial controls.
+
+CORE MODULES
+- Chart of Accounts: Define account groups, ledgers and posting structures.
+- Journal Entries: Capture and review transactions with references.
+- Accounts Receivable: Follow invoices, collections and outstanding amounts.
+- Accounts Payable: Manage bills, approvals and vendor payments.
+- Expenses & Budgets: Organize cost centers, requests and expense categories.
+- Financial Statements: Prepare ledger extracts and management reporting.
+
+OUTCOMES TO EVALUATE
+- Receivable aging: Review overdue balances and collection priorities.
+- Payable obligations: Track upcoming due dates and approved payment commitments.
+- Cash visibility: Review cash inflows, outflows and forecast assumptions.
+- Financial controls: Review unmatched transactions and pending approvals.
+
+REFERENCE TECHNOLOGY OPTIONS
+Frontend: Vue / React, TypeScript, Data tables
+Backend: Laravel / PHP, REST APIs, Scheduled tasks
+Data: PostgreSQL / MySQL, Audit history, Backup controls
+Integration: Payment gateways, Bank file imports, ERP APIs
+
+Note: this is an illustrative solution overview, not a verified delivered-project specification, client reference or performance guarantee. Final scope and architecture depend on assessment.
+https://tsebd.com/

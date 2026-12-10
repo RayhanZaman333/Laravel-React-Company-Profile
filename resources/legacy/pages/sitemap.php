@@ -3,7 +3,7 @@
 <section class="section"><div class="container">
   <?php tse_section_head('Website Directory','Find the information you need.'); ?>
   <div class="row g-4 justify-content-center">
-    <div class="col-md-6"><div class="tse-sitemap-card reveal"><h2>Main Pages</h2><ul><?php foreach([''=>'Home','about'=>'About Us','services'=>'Services','projects'=>'Projects & Solutions','clients'=>'Clients & Industries','contact'=>'Contact Us'] as $sitemapRoute=>$name): ?><li><a href="<?= tse_page($sitemapRoute) ?>"><?= tse_e($name) ?><i class="bi bi-arrow-up-right"></i></a></li><?php endforeach; ?></ul></div></div>
+    <div class="col-md-6"><div class="tse-sitemap-card reveal"><h2>Main Pages</h2><ul><?php foreach([''=>'Home','about'=>'About Us','services'=>'Services','projects'=>'Projects & Solutions','clients'=>'Clients & Industries','contact'=>'Contact Us','news'=>'News & Insights'] as $sitemapRoute=>$name): ?><li><a href="<?= tse_page($sitemapRoute) ?>"><?= tse_e($name) ?><i class="bi bi-arrow-up-right"></i></a></li><?php endforeach; ?></ul></div></div>
     <div class="col-md-6"><div class="tse-sitemap-card reveal"><h2>Services</h2><ul>
       <?php foreach($TSE_SERVICES as $slug=>$service): ?>
         <li><a href="<?= tse_page('services/'.$slug) ?>"><?= tse_e($service['title']) ?><i class="bi bi-arrow-up-right"></i></a></li>

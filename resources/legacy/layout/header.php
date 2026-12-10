@@ -15,7 +15,7 @@ $isMissing = ($pageKey ?? '') === '404';
 <link rel="icon" type="image/png" href="<?= tse_image(tse_setting('favicon')) ?>">
 <?php if ($isHome): ?><link rel="preload" as="image" href="<?= tse_asset('images/hero/tse-custom-software.jpg') ?>" fetchpriority="high"><?php endif; ?>
 <link rel="canonical" href="<?= tse_e($seoUrl) ?>">
-<meta property="og:type" content="website">
+<meta property="og:type" content="<?= !empty($newsDetail)?'article':'website' ?>">
 <meta property="og:site_name" content="<?= tse_e(tse_name()) ?>">
 <meta property="og:title" content="<?= tse_e($seoTitle) ?>">
 <meta property="og:description" content="<?= tse_e($seoDesc) ?>">
@@ -37,6 +37,7 @@ $isMissing = ($pageKey ?? '') === '404';
 <link href="<?= tse_asset('css/tse-rev3.css') ?>?v=4.0.0" rel="stylesheet">
 <link href="<?= tse_asset('css/tse-rev4.css') ?>?v=4.0.0" rel="stylesheet">
 <link href="<?= tse_asset('css/tse-products.css') ?>?v=6.0.0" rel="stylesheet">
+<link href="<?= tse_asset('css/tse-cms-v2.css') ?>?v=2.0" rel="stylesheet">
 <noscript><style>.tse-preloader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <script type="application/ld+json"><?= $seoJson ?></script>
 </head>

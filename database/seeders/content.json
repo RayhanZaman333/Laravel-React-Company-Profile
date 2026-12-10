@@ -945,6 +945,198 @@
       "order_no": 115,
       "status": true,
       "description": ""
+    },
+    {
+      "id": 116,
+      "title": "News & Insights / View",
+      "slug": "news.view",
+      "description": "",
+      "order_no": 116,
+      "status": true
+    },
+    {
+      "id": 117,
+      "title": "News & Insights / Create",
+      "slug": "news.create",
+      "description": "",
+      "order_no": 117,
+      "status": true
+    },
+    {
+      "id": 118,
+      "title": "News & Insights / Update",
+      "slug": "news.update",
+      "description": "",
+      "order_no": 118,
+      "status": true
+    },
+    {
+      "id": 119,
+      "title": "News & Insights / Delete",
+      "slug": "news.delete",
+      "description": "",
+      "order_no": 119,
+      "status": true
+    },
+    {
+      "id": 120,
+      "title": "News Event Images / View",
+      "slug": "news_images.view",
+      "description": "",
+      "order_no": 120,
+      "status": true
+    },
+    {
+      "id": 121,
+      "title": "News Event Images / Create",
+      "slug": "news_images.create",
+      "description": "",
+      "order_no": 121,
+      "status": true
+    },
+    {
+      "id": 122,
+      "title": "News Event Images / Update",
+      "slug": "news_images.update",
+      "description": "",
+      "order_no": 122,
+      "status": true
+    },
+    {
+      "id": 123,
+      "title": "News Event Images / Delete",
+      "slug": "news_images.delete",
+      "description": "",
+      "order_no": 123,
+      "status": true
+    },
+    {
+      "id": 124,
+      "title": "Project Advanced Capabilities / View",
+      "slug": "project_capabilities.view",
+      "description": "",
+      "order_no": 124,
+      "status": true
+    },
+    {
+      "id": 125,
+      "title": "Project Advanced Capabilities / Create",
+      "slug": "project_capabilities.create",
+      "description": "",
+      "order_no": 125,
+      "status": true
+    },
+    {
+      "id": 126,
+      "title": "Project Advanced Capabilities / Update",
+      "slug": "project_capabilities.update",
+      "description": "",
+      "order_no": 126,
+      "status": true
+    },
+    {
+      "id": 127,
+      "title": "Project Advanced Capabilities / Delete",
+      "slug": "project_capabilities.delete",
+      "description": "",
+      "order_no": 127,
+      "status": true
+    },
+    {
+      "id": 128,
+      "title": "Project Analytical Insights / View",
+      "slug": "project_insights.view",
+      "description": "",
+      "order_no": 128,
+      "status": true
+    },
+    {
+      "id": 129,
+      "title": "Project Analytical Insights / Create",
+      "slug": "project_insights.create",
+      "description": "",
+      "order_no": 129,
+      "status": true
+    },
+    {
+      "id": 130,
+      "title": "Project Analytical Insights / Update",
+      "slug": "project_insights.update",
+      "description": "",
+      "order_no": 130,
+      "status": true
+    },
+    {
+      "id": 131,
+      "title": "Project Analytical Insights / Delete",
+      "slug": "project_insights.delete",
+      "description": "",
+      "order_no": 131,
+      "status": true
+    },
+    {
+      "id": 132,
+      "title": "Project Client Deployments / View",
+      "slug": "project_clients.view",
+      "description": "",
+      "order_no": 132,
+      "status": true
+    },
+    {
+      "id": 133,
+      "title": "Project Client Deployments / Create",
+      "slug": "project_clients.create",
+      "description": "",
+      "order_no": 133,
+      "status": true
+    },
+    {
+      "id": 134,
+      "title": "Project Client Deployments / Update",
+      "slug": "project_clients.update",
+      "description": "",
+      "order_no": 134,
+      "status": true
+    },
+    {
+      "id": 135,
+      "title": "Project Client Deployments / Delete",
+      "slug": "project_clients.delete",
+      "description": "",
+      "order_no": 135,
+      "status": true
+    },
+    {
+      "id": 136,
+      "title": "Project Resources / View",
+      "slug": "project_resources.view",
+      "description": "",
+      "order_no": 136,
+      "status": true
+    },
+    {
+      "id": 137,
+      "title": "Project Resources / Create",
+      "slug": "project_resources.create",
+      "description": "",
+      "order_no": 137,
+      "status": true
+    },
+    {
+      "id": 138,
+      "title": "Project Resources / Update",
+      "slug": "project_resources.update",
+      "description": "",
+      "order_no": 138,
+      "status": true
+    },
+    {
+      "id": 139,
+      "title": "Project Resources / Delete",
+      "slug": "project_resources.delete",
+      "description": "",
+      "order_no": 139,
+      "status": true
     }
   ],
   "role_permissions": [
@@ -3061,6 +3253,510 @@
       "permission_id": 20,
       "order_no": 302,
       "status": true
+    },
+    {
+      "id": 303,
+      "role_id": 1,
+      "permission_id": 116,
+      "order_no": 303,
+      "status": true
+    },
+    {
+      "id": 304,
+      "role_id": 2,
+      "permission_id": 116,
+      "order_no": 304,
+      "status": true
+    },
+    {
+      "id": 305,
+      "role_id": 3,
+      "permission_id": 116,
+      "order_no": 305,
+      "status": true
+    },
+    {
+      "id": 306,
+      "role_id": 1,
+      "permission_id": 117,
+      "order_no": 306,
+      "status": true
+    },
+    {
+      "id": 307,
+      "role_id": 2,
+      "permission_id": 117,
+      "order_no": 307,
+      "status": true
+    },
+    {
+      "id": 308,
+      "role_id": 3,
+      "permission_id": 117,
+      "order_no": 308,
+      "status": true
+    },
+    {
+      "id": 309,
+      "role_id": 1,
+      "permission_id": 118,
+      "order_no": 309,
+      "status": true
+    },
+    {
+      "id": 310,
+      "role_id": 2,
+      "permission_id": 118,
+      "order_no": 310,
+      "status": true
+    },
+    {
+      "id": 311,
+      "role_id": 3,
+      "permission_id": 118,
+      "order_no": 311,
+      "status": true
+    },
+    {
+      "id": 312,
+      "role_id": 1,
+      "permission_id": 119,
+      "order_no": 312,
+      "status": true
+    },
+    {
+      "id": 313,
+      "role_id": 2,
+      "permission_id": 119,
+      "order_no": 313,
+      "status": true
+    },
+    {
+      "id": 314,
+      "role_id": 3,
+      "permission_id": 119,
+      "order_no": 314,
+      "status": true
+    },
+    {
+      "id": 315,
+      "role_id": 1,
+      "permission_id": 120,
+      "order_no": 315,
+      "status": true
+    },
+    {
+      "id": 316,
+      "role_id": 2,
+      "permission_id": 120,
+      "order_no": 316,
+      "status": true
+    },
+    {
+      "id": 317,
+      "role_id": 3,
+      "permission_id": 120,
+      "order_no": 317,
+      "status": true
+    },
+    {
+      "id": 318,
+      "role_id": 1,
+      "permission_id": 121,
+      "order_no": 318,
+      "status": true
+    },
+    {
+      "id": 319,
+      "role_id": 2,
+      "permission_id": 121,
+      "order_no": 319,
+      "status": true
+    },
+    {
+      "id": 320,
+      "role_id": 3,
+      "permission_id": 121,
+      "order_no": 320,
+      "status": true
+    },
+    {
+      "id": 321,
+      "role_id": 1,
+      "permission_id": 122,
+      "order_no": 321,
+      "status": true
+    },
+    {
+      "id": 322,
+      "role_id": 2,
+      "permission_id": 122,
+      "order_no": 322,
+      "status": true
+    },
+    {
+      "id": 323,
+      "role_id": 3,
+      "permission_id": 122,
+      "order_no": 323,
+      "status": true
+    },
+    {
+      "id": 324,
+      "role_id": 1,
+      "permission_id": 123,
+      "order_no": 324,
+      "status": true
+    },
+    {
+      "id": 325,
+      "role_id": 2,
+      "permission_id": 123,
+      "order_no": 325,
+      "status": true
+    },
+    {
+      "id": 326,
+      "role_id": 3,
+      "permission_id": 123,
+      "order_no": 326,
+      "status": true
+    },
+    {
+      "id": 327,
+      "role_id": 1,
+      "permission_id": 124,
+      "order_no": 327,
+      "status": true
+    },
+    {
+      "id": 328,
+      "role_id": 2,
+      "permission_id": 124,
+      "order_no": 328,
+      "status": true
+    },
+    {
+      "id": 329,
+      "role_id": 3,
+      "permission_id": 124,
+      "order_no": 329,
+      "status": true
+    },
+    {
+      "id": 330,
+      "role_id": 1,
+      "permission_id": 125,
+      "order_no": 330,
+      "status": true
+    },
+    {
+      "id": 331,
+      "role_id": 2,
+      "permission_id": 125,
+      "order_no": 331,
+      "status": true
+    },
+    {
+      "id": 332,
+      "role_id": 3,
+      "permission_id": 125,
+      "order_no": 332,
+      "status": true
+    },
+    {
+      "id": 333,
+      "role_id": 1,
+      "permission_id": 126,
+      "order_no": 333,
+      "status": true
+    },
+    {
+      "id": 334,
+      "role_id": 2,
+      "permission_id": 126,
+      "order_no": 334,
+      "status": true
+    },
+    {
+      "id": 335,
+      "role_id": 3,
+      "permission_id": 126,
+      "order_no": 335,
+      "status": true
+    },
+    {
+      "id": 336,
+      "role_id": 1,
+      "permission_id": 127,
+      "order_no": 336,
+      "status": true
+    },
+    {
+      "id": 337,
+      "role_id": 2,
+      "permission_id": 127,
+      "order_no": 337,
+      "status": true
+    },
+    {
+      "id": 338,
+      "role_id": 3,
+      "permission_id": 127,
+      "order_no": 338,
+      "status": true
+    },
+    {
+      "id": 339,
+      "role_id": 1,
+      "permission_id": 128,
+      "order_no": 339,
+      "status": true
+    },
+    {
+      "id": 340,
+      "role_id": 2,
+      "permission_id": 128,
+      "order_no": 340,
+      "status": true
+    },
+    {
+      "id": 341,
+      "role_id": 3,
+      "permission_id": 128,
+      "order_no": 341,
+      "status": true
+    },
+    {
+      "id": 342,
+      "role_id": 1,
+      "permission_id": 129,
+      "order_no": 342,
+      "status": true
+    },
+    {
+      "id": 343,
+      "role_id": 2,
+      "permission_id": 129,
+      "order_no": 343,
+      "status": true
+    },
+    {
+      "id": 344,
+      "role_id": 3,
+      "permission_id": 129,
+      "order_no": 344,
+      "status": true
+    },
+    {
+      "id": 345,
+      "role_id": 1,
+      "permission_id": 130,
+      "order_no": 345,
+      "status": true
+    },
+    {
+      "id": 346,
+      "role_id": 2,
+      "permission_id": 130,
+      "order_no": 346,
+      "status": true
+    },
+    {
+      "id": 347,
+      "role_id": 3,
+      "permission_id": 130,
+      "order_no": 347,
+      "status": true
+    },
+    {
+      "id": 348,
+      "role_id": 1,
+      "permission_id": 131,
+      "order_no": 348,
+      "status": true
+    },
+    {
+      "id": 349,
+      "role_id": 2,
+      "permission_id": 131,
+      "order_no": 349,
+      "status": true
+    },
+    {
+      "id": 350,
+      "role_id": 3,
+      "permission_id": 131,
+      "order_no": 350,
+      "status": true
+    },
+    {
+      "id": 351,
+      "role_id": 1,
+      "permission_id": 132,
+      "order_no": 351,
+      "status": true
+    },
+    {
+      "id": 352,
+      "role_id": 2,
+      "permission_id": 132,
+      "order_no": 352,
+      "status": true
+    },
+    {
+      "id": 353,
+      "role_id": 3,
+      "permission_id": 132,
+      "order_no": 353,
+      "status": true
+    },
+    {
+      "id": 354,
+      "role_id": 1,
+      "permission_id": 133,
+      "order_no": 354,
+      "status": true
+    },
+    {
+      "id": 355,
+      "role_id": 2,
+      "permission_id": 133,
+      "order_no": 355,
+      "status": true
+    },
+    {
+      "id": 356,
+      "role_id": 3,
+      "permission_id": 133,
+      "order_no": 356,
+      "status": true
+    },
+    {
+      "id": 357,
+      "role_id": 1,
+      "permission_id": 134,
+      "order_no": 357,
+      "status": true
+    },
+    {
+      "id": 358,
+      "role_id": 2,
+      "permission_id": 134,
+      "order_no": 358,
+      "status": true
+    },
+    {
+      "id": 359,
+      "role_id": 3,
+      "permission_id": 134,
+      "order_no": 359,
+      "status": true
+    },
+    {
+      "id": 360,
+      "role_id": 1,
+      "permission_id": 135,
+      "order_no": 360,
+      "status": true
+    },
+    {
+      "id": 361,
+      "role_id": 2,
+      "permission_id": 135,
+      "order_no": 361,
+      "status": true
+    },
+    {
+      "id": 362,
+      "role_id": 3,
+      "permission_id": 135,
+      "order_no": 362,
+      "status": true
+    },
+    {
+      "id": 363,
+      "role_id": 1,
+      "permission_id": 136,
+      "order_no": 363,
+      "status": true
+    },
+    {
+      "id": 364,
+      "role_id": 2,
+      "permission_id": 136,
+      "order_no": 364,
+      "status": true
+    },
+    {
+      "id": 365,
+      "role_id": 3,
+      "permission_id": 136,
+      "order_no": 365,
+      "status": true
+    },
+    {
+      "id": 366,
+      "role_id": 1,
+      "permission_id": 137,
+      "order_no": 366,
+      "status": true
+    },
+    {
+      "id": 367,
+      "role_id": 2,
+      "permission_id": 137,
+      "order_no": 367,
+      "status": true
+    },
+    {
+      "id": 368,
+      "role_id": 3,
+      "permission_id": 137,
+      "order_no": 368,
+      "status": true
+    },
+    {
+      "id": 369,
+      "role_id": 1,
+      "permission_id": 138,
+      "order_no": 369,
+      "status": true
+    },
+    {
+      "id": 370,
+      "role_id": 2,
+      "permission_id": 138,
+      "order_no": 370,
+      "status": true
+    },
+    {
+      "id": 371,
+      "role_id": 3,
+      "permission_id": 138,
+      "order_no": 371,
+      "status": true
+    },
+    {
+      "id": 372,
+      "role_id": 1,
+      "permission_id": 139,
+      "order_no": 372,
+      "status": true
+    },
+    {
+      "id": 373,
+      "role_id": 2,
+      "permission_id": 139,
+      "order_no": 373,
+      "status": true
+    },
+    {
+      "id": 374,
+      "role_id": 3,
+      "permission_id": 139,
+      "order_no": 374,
+      "status": true
     }
   ],
   "users": [
@@ -3386,6 +4082,66 @@
       "database_table": "page_views",
       "dynamic_module": false,
       "order_no": 28,
+      "status": true
+    },
+    {
+      "id": 29,
+      "title": "News & Insights",
+      "module_key": "news",
+      "model_name": "App\\Models\\News",
+      "database_table": "news",
+      "dynamic_module": true,
+      "order_no": 29,
+      "status": true
+    },
+    {
+      "id": 30,
+      "title": "News Event Images",
+      "module_key": "news_images",
+      "model_name": "App\\Models\\NewsImage",
+      "database_table": "news_images",
+      "dynamic_module": true,
+      "order_no": 30,
+      "status": true
+    },
+    {
+      "id": 31,
+      "title": "Project Advanced Capabilities",
+      "module_key": "project_capabilities",
+      "model_name": "App\\Models\\ProjectCapability",
+      "database_table": "project_capabilities",
+      "dynamic_module": true,
+      "order_no": 31,
+      "status": true
+    },
+    {
+      "id": 32,
+      "title": "Project Analytical Insights",
+      "module_key": "project_insights",
+      "model_name": "App\\Models\\ProjectInsight",
+      "database_table": "project_insights",
+      "dynamic_module": true,
+      "order_no": 32,
+      "status": true
+    },
+    {
+      "id": 33,
+      "title": "Project Client Deployments",
+      "module_key": "project_clients",
+      "model_name": "App\\Models\\ProjectClient",
+      "database_table": "project_clients",
+      "dynamic_module": true,
+      "order_no": 33,
+      "status": true
+    },
+    {
+      "id": 34,
+      "title": "Project Resources",
+      "module_key": "project_resources",
+      "model_name": "App\\Models\\ProjectResource",
+      "database_table": "project_resources",
+      "dynamic_module": true,
+      "order_no": 34,
       "status": true
     }
   ],
@@ -3856,7 +4612,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 2,
@@ -3937,7 +4696,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 3,
@@ -4019,7 +4781,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 4,
@@ -4099,7 +4864,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 5,
@@ -4179,7 +4947,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 6,
@@ -4260,7 +5031,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 7,
@@ -4341,7 +5115,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 8,
@@ -4422,7 +5199,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 9,
@@ -4502,7 +5282,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     },
     {
       "id": 10,
@@ -4584,7 +5367,10 @@
       "status": true,
       "client_id": null,
       "url": "",
-      "is_featured": false
+      "is_featured": false,
+      "demo_video_url": "",
+      "demo_video_file": "",
+      "demo_video_title": "Project demonstration"
     }
   ],
   "project_images": [
@@ -4867,7 +5653,8 @@
       "description": "Manage ledgers, receivables, payments and financial summaries.",
       "icon": "bi-cash-stack",
       "order_no": 1,
-      "status": true
+      "status": true,
+      "image": "projects/erp/overview.svg"
     },
     {
       "id": 2,
@@ -4876,7 +5663,8 @@
       "description": "Run purchase requests, approvals, purchase orders and vendor records.",
       "icon": "bi-bag-check",
       "order_no": 2,
-      "status": true
+      "status": true,
+      "image": "projects/erp/workspace.svg"
     },
     {
       "id": 3,
@@ -4885,7 +5673,8 @@
       "description": "Track stock movement, warehouses, reorder needs and transfers.",
       "icon": "bi-box-seam",
       "order_no": 3,
-      "status": true
+      "status": true,
+      "image": "projects/erp/reports.svg"
     },
     {
       "id": 4,
@@ -4894,7 +5683,8 @@
       "description": "Connect customer quotations, orders and billing activity.",
       "icon": "bi-cart-check",
       "order_no": 4,
-      "status": true
+      "status": true,
+      "image": "projects/erp/overview.svg"
     },
     {
       "id": 5,
@@ -4903,7 +5693,8 @@
       "description": "Set permissions, review stages and responsibility by department.",
       "icon": "bi-shield-lock",
       "order_no": 5,
-      "status": true
+      "status": true,
+      "image": "projects/erp/workspace.svg"
     },
     {
       "id": 6,
@@ -4912,7 +5703,8 @@
       "description": "Explore consolidated operational indicators and drill-down reports.",
       "icon": "bi-bar-chart-line",
       "order_no": 6,
-      "status": true
+      "status": true,
+      "image": "projects/erp/reports.svg"
     },
     {
       "id": 7,
@@ -4921,7 +5713,8 @@
       "description": "Maintain structured employee, department and employment records.",
       "icon": "bi-person-vcard",
       "order_no": 7,
-      "status": true
+      "status": true,
+      "image": "projects/hrm/overview.svg"
     },
     {
       "id": 8,
@@ -4930,7 +5723,8 @@
       "description": "Capture time records, schedules and exception handling.",
       "icon": "bi-clock-history",
       "order_no": 8,
-      "status": true
+      "status": true,
+      "image": "projects/hrm/workspace.svg"
     },
     {
       "id": 9,
@@ -4939,7 +5733,8 @@
       "description": "Route leave applications through configurable approval steps.",
       "icon": "bi-calendar-check",
       "order_no": 9,
-      "status": true
+      "status": true,
+      "image": "projects/hrm/reports.svg"
     },
     {
       "id": 10,
@@ -4948,7 +5743,8 @@
       "description": "Prepare salary components, allowances, deductions and payslips.",
       "icon": "bi-wallet2",
       "order_no": 10,
-      "status": true
+      "status": true,
+      "image": "projects/hrm/overview.svg"
     },
     {
       "id": 11,
@@ -4957,7 +5753,8 @@
       "description": "Coordinate goals, assessments and review cycles.",
       "icon": "bi-clipboard-data",
       "order_no": 11,
-      "status": true
+      "status": true,
+      "image": "projects/hrm/workspace.svg"
     },
     {
       "id": 12,
@@ -4966,7 +5763,8 @@
       "description": "Give employees secure access to requests and personal information.",
       "icon": "bi-person-workspace",
       "order_no": 12,
-      "status": true
+      "status": true,
+      "image": "projects/hrm/reports.svg"
     },
     {
       "id": 13,
@@ -4975,7 +5773,8 @@
       "description": "Capture, qualify and assign incoming prospects.",
       "icon": "bi-person-plus",
       "order_no": 13,
-      "status": true
+      "status": true,
+      "image": "projects/crm/overview.svg"
     },
     {
       "id": 14,
@@ -4984,7 +5783,8 @@
       "description": "Track opportunities through customizable stages.",
       "icon": "bi-kanban",
       "order_no": 14,
-      "status": true
+      "status": true,
+      "image": "projects/crm/workspace.svg"
     },
     {
       "id": 15,
@@ -4993,7 +5793,8 @@
       "description": "Build a searchable history of customer relationships.",
       "icon": "bi-person-rolodex",
       "order_no": 15,
-      "status": true
+      "status": true,
+      "image": "projects/crm/reports.svg"
     },
     {
       "id": 16,
@@ -5002,7 +5803,8 @@
       "description": "Schedule follow-ups, reminders and meetings.",
       "icon": "bi-list-check",
       "order_no": 16,
-      "status": true
+      "status": true,
+      "image": "projects/crm/overview.svg"
     },
     {
       "id": 17,
@@ -5011,7 +5813,8 @@
       "description": "Organize customer requests, escalation and resolution.",
       "icon": "bi-headset",
       "order_no": 17,
-      "status": true
+      "status": true,
+      "image": "projects/crm/workspace.svg"
     },
     {
       "id": 18,
@@ -5020,7 +5823,8 @@
       "description": "Monitor pipeline movement and team activity.",
       "icon": "bi-graph-up-arrow",
       "order_no": 18,
-      "status": true
+      "status": true,
+      "image": "projects/crm/reports.svg"
     },
     {
       "id": 19,
@@ -5029,7 +5833,8 @@
       "description": "Maintain item, category, unit and barcode information.",
       "icon": "bi-upc-scan",
       "order_no": 19,
-      "status": true
+      "status": true,
+      "image": "projects/inventory/overview.svg"
     },
     {
       "id": 20,
@@ -5038,7 +5843,8 @@
       "description": "Manage locations, stores and stock balances.",
       "icon": "bi-buildings",
       "order_no": 20,
-      "status": true
+      "status": true,
+      "image": "projects/inventory/workspace.svg"
     },
     {
       "id": 21,
@@ -5047,7 +5853,8 @@
       "description": "Track requisitions, purchase orders and receipts.",
       "icon": "bi-bag-check",
       "order_no": 21,
-      "status": true
+      "status": true,
+      "image": "projects/inventory/reports.svg"
     },
     {
       "id": 22,
@@ -5056,7 +5863,8 @@
       "description": "Record inter-store and inter-location movement.",
       "icon": "bi-arrow-left-right",
       "order_no": 22,
-      "status": true
+      "status": true,
+      "image": "projects/inventory/overview.svg"
     },
     {
       "id": 23,
@@ -5065,7 +5873,8 @@
       "description": "Control stock reconciliation and exception reasons.",
       "icon": "bi-clipboard-check",
       "order_no": 23,
-      "status": true
+      "status": true,
+      "image": "projects/inventory/workspace.svg"
     },
     {
       "id": 24,
@@ -5074,7 +5883,8 @@
       "description": "Review valuation, movement and stock alerts.",
       "icon": "bi-bar-chart",
       "order_no": 24,
-      "status": true
+      "status": true,
+      "image": "projects/inventory/reports.svg"
     },
     {
       "id": 25,
@@ -5083,7 +5893,8 @@
       "description": "Define account groups, ledgers and posting structures.",
       "icon": "bi-diagram-3",
       "order_no": 25,
-      "status": true
+      "status": true,
+      "image": "projects/accounting/overview.svg"
     },
     {
       "id": 26,
@@ -5092,7 +5903,8 @@
       "description": "Capture and review transactions with references.",
       "icon": "bi-journal-text",
       "order_no": 26,
-      "status": true
+      "status": true,
+      "image": "projects/accounting/workspace.svg"
     },
     {
       "id": 27,
@@ -5101,7 +5913,8 @@
       "description": "Follow invoices, collections and outstanding amounts.",
       "icon": "bi-receipt",
       "order_no": 27,
-      "status": true
+      "status": true,
+      "image": "projects/accounting/reports.svg"
     },
     {
       "id": 28,
@@ -5110,7 +5923,8 @@
       "description": "Manage bills, approvals and vendor payments.",
       "icon": "bi-credit-card",
       "order_no": 28,
-      "status": true
+      "status": true,
+      "image": "projects/accounting/overview.svg"
     },
     {
       "id": 29,
@@ -5119,7 +5933,8 @@
       "description": "Organize cost centers, requests and expense categories.",
       "icon": "bi-wallet2",
       "order_no": 29,
-      "status": true
+      "status": true,
+      "image": "projects/accounting/workspace.svg"
     },
     {
       "id": 30,
@@ -5128,7 +5943,8 @@
       "description": "Prepare ledger extracts and management reporting.",
       "icon": "bi-file-earmark-bar-graph",
       "order_no": 30,
-      "status": true
+      "status": true,
+      "image": "projects/accounting/reports.svg"
     },
     {
       "id": 31,
@@ -5137,7 +5953,8 @@
       "description": "Support barcode lookup, cart totals and receipts.",
       "icon": "bi-basket",
       "order_no": 31,
-      "status": true
+      "status": true,
+      "image": "projects/pos/overview.svg"
     },
     {
       "id": 32,
@@ -5146,7 +5963,8 @@
       "description": "Manage products, variants and categories.",
       "icon": "bi-tags",
       "order_no": 32,
-      "status": true
+      "status": true,
+      "image": "projects/pos/workspace.svg"
     },
     {
       "id": 33,
@@ -5155,7 +5973,8 @@
       "description": "Configure eligible promotions and pricing rules.",
       "icon": "bi-percent",
       "order_no": 33,
-      "status": true
+      "status": true,
+      "image": "projects/pos/reports.svg"
     },
     {
       "id": 34,
@@ -5164,7 +5983,8 @@
       "description": "Organize outlets, counters and staff permissions.",
       "icon": "bi-shop-window",
       "order_no": 34,
-      "status": true
+      "status": true,
+      "image": "projects/pos/overview.svg"
     },
     {
       "id": 35,
@@ -5173,7 +5993,8 @@
       "description": "Handle authorized returns and corrections.",
       "icon": "bi-arrow-counterclockwise",
       "order_no": 35,
-      "status": true
+      "status": true,
+      "image": "projects/pos/workspace.svg"
     },
     {
       "id": 36,
@@ -5182,7 +6003,8 @@
       "description": "See store summaries and transaction breakdowns.",
       "icon": "bi-graph-up",
       "order_no": 36,
-      "status": true
+      "status": true,
+      "image": "projects/pos/reports.svg"
     },
     {
       "id": 37,
@@ -5191,7 +6013,8 @@
       "description": "Store records with categories and metadata.",
       "icon": "bi-folder2-open",
       "order_no": 37,
-      "status": true
+      "status": true,
+      "image": "projects/dms/overview.svg"
     },
     {
       "id": 38,
@@ -5200,7 +6023,8 @@
       "description": "Find records using text and structured fields.",
       "icon": "bi-search",
       "order_no": 38,
-      "status": true
+      "status": true,
+      "image": "projects/dms/workspace.svg"
     },
     {
       "id": 39,
@@ -5209,7 +6033,8 @@
       "description": "Track revision sequences and document activity.",
       "icon": "bi-clock-history",
       "order_no": 39,
-      "status": true
+      "status": true,
+      "image": "projects/dms/reports.svg"
     },
     {
       "id": 40,
@@ -5218,7 +6043,8 @@
       "description": "Route review and approval requests.",
       "icon": "bi-check2-square",
       "order_no": 40,
-      "status": true
+      "status": true,
+      "image": "projects/dms/overview.svg"
     },
     {
       "id": 41,
@@ -5227,7 +6053,8 @@
       "description": "Restrict access by roles and document context.",
       "icon": "bi-shield-check",
       "order_no": 41,
-      "status": true
+      "status": true,
+      "image": "projects/dms/workspace.svg"
     },
     {
       "id": 42,
@@ -5236,7 +6063,8 @@
       "description": "Incorporate document capture and searchable text.",
       "icon": "bi-file-earmark-text",
       "order_no": 42,
-      "status": true
+      "status": true,
+      "image": "projects/dms/reports.svg"
     },
     {
       "id": 43,
@@ -5245,7 +6073,8 @@
       "description": "Bring prioritized KPIs into a single view.",
       "icon": "bi-speedometer2",
       "order_no": 43,
-      "status": true
+      "status": true,
+      "image": "projects/business-intelligence/overview.svg"
     },
     {
       "id": 44,
@@ -5254,7 +6083,8 @@
       "description": "Connect agreed data sources and refresh rules.",
       "icon": "bi-diagram-2",
       "order_no": 44,
-      "status": true
+      "status": true,
+      "image": "projects/business-intelligence/workspace.svg"
     },
     {
       "id": 45,
@@ -5263,7 +6093,8 @@
       "description": "Filter, drill down and compare business periods.",
       "icon": "bi-bar-chart-line",
       "order_no": 45,
-      "status": true
+      "status": true,
+      "image": "projects/business-intelligence/reports.svg"
     },
     {
       "id": 46,
@@ -5272,7 +6103,8 @@
       "description": "Track targets, thresholds and exceptions.",
       "icon": "bi-bullseye",
       "order_no": 46,
-      "status": true
+      "status": true,
+      "image": "projects/business-intelligence/overview.svg"
     },
     {
       "id": 47,
@@ -5281,7 +6113,8 @@
       "description": "Share reports in approved formats.",
       "icon": "bi-file-earmark-arrow-down",
       "order_no": 47,
-      "status": true
+      "status": true,
+      "image": "projects/business-intelligence/workspace.svg"
     },
     {
       "id": 48,
@@ -5290,7 +6123,8 @@
       "description": "Set roles and data visibility rules.",
       "icon": "bi-lock",
       "order_no": 48,
-      "status": true
+      "status": true,
+      "image": "projects/business-intelligence/reports.svg"
     },
     {
       "id": 49,
@@ -5299,7 +6133,8 @@
       "description": "Build categories, variants, media and product details.",
       "icon": "bi-grid",
       "order_no": 49,
-      "status": true
+      "status": true,
+      "image": "projects/ecommerce/overview.svg"
     },
     {
       "id": 50,
@@ -5308,7 +6143,8 @@
       "description": "Help customers discover relevant products.",
       "icon": "bi-funnel",
       "order_no": 50,
-      "status": true
+      "status": true,
+      "image": "projects/ecommerce/workspace.svg"
     },
     {
       "id": 51,
@@ -5317,7 +6153,8 @@
       "description": "Support order confirmation and payment options.",
       "icon": "bi-bag-check",
       "order_no": 51,
-      "status": true
+      "status": true,
+      "image": "projects/ecommerce/reports.svg"
     },
     {
       "id": 52,
@@ -5326,7 +6163,8 @@
       "description": "Track order states, invoices and deliveries.",
       "icon": "bi-truck",
       "order_no": 52,
-      "status": true
+      "status": true,
+      "image": "projects/ecommerce/overview.svg"
     },
     {
       "id": 53,
@@ -5335,7 +6173,8 @@
       "description": "Configure promotions and customer incentives.",
       "icon": "bi-ticket-perforated",
       "order_no": 53,
-      "status": true
+      "status": true,
+      "image": "projects/ecommerce/workspace.svg"
     },
     {
       "id": 54,
@@ -5344,7 +6183,8 @@
       "description": "Monitor sales, product and customer trends.",
       "icon": "bi-bar-chart",
       "order_no": 54,
-      "status": true
+      "status": true,
+      "image": "projects/ecommerce/reports.svg"
     },
     {
       "id": 55,
@@ -5353,7 +6193,8 @@
       "description": "Create projects, teams and access roles.",
       "icon": "bi-folder",
       "order_no": 55,
-      "status": true
+      "status": true,
+      "image": "projects/project-management/overview.svg"
     },
     {
       "id": 56,
@@ -5362,7 +6203,8 @@
       "description": "Manage assignments, states and priorities.",
       "icon": "bi-kanban",
       "order_no": 56,
-      "status": true
+      "status": true,
+      "image": "projects/project-management/workspace.svg"
     },
     {
       "id": 57,
@@ -5371,7 +6213,8 @@
       "description": "Visualize phases, deadlines and dependencies.",
       "icon": "bi-calendar-range",
       "order_no": 57,
-      "status": true
+      "status": true,
+      "image": "projects/project-management/reports.svg"
     },
     {
       "id": 58,
@@ -5380,7 +6223,8 @@
       "description": "Record decisions and feedback in context.",
       "icon": "bi-chat-square-text",
       "order_no": 58,
-      "status": true
+      "status": true,
+      "image": "projects/project-management/overview.svg"
     },
     {
       "id": 59,
@@ -5389,7 +6233,8 @@
       "description": "Attach relevant artifacts to work items.",
       "icon": "bi-paperclip",
       "order_no": 59,
-      "status": true
+      "status": true,
+      "image": "projects/project-management/workspace.svg"
     },
     {
       "id": 60,
@@ -5398,7 +6243,8 @@
       "description": "Produce status, workload and milestone summaries.",
       "icon": "bi-clipboard-data",
       "order_no": 60,
-      "status": true
+      "status": true,
+      "image": "projects/project-management/reports.svg"
     }
   ],
   "pages": [
@@ -5665,6 +6511,54 @@
       "show_button": false,
       "seo_title": "",
       "noindex": false
+    },
+    {
+      "title": "News & Insights",
+      "slug": "news",
+      "template": "news",
+      "eyebrow": "TSE JOURNAL",
+      "heading": "News & Insights",
+      "summary": "Explore ideas, technology perspectives and company updates.",
+      "banner": "",
+      "show_breadcrumb": true,
+      "show_title": true,
+      "show_summary": true,
+      "button_title": "",
+      "link_type": "page",
+      "link_page": "",
+      "link_url": "",
+      "link_file": "",
+      "show_button": false,
+      "seo_title": "",
+      "seo_description": "Technology insights and company news from The Software Engineers Ltd.",
+      "noindex": false,
+      "order_no": 12,
+      "status": true,
+      "id": 12
+    },
+    {
+      "title": "News Detail",
+      "slug": "news-detail",
+      "template": "news-detail",
+      "eyebrow": "TSE JOURNAL",
+      "heading": "",
+      "summary": "",
+      "banner": "",
+      "show_breadcrumb": true,
+      "show_title": true,
+      "show_summary": true,
+      "button_title": "",
+      "link_type": "page",
+      "link_page": "",
+      "link_url": "",
+      "link_file": "",
+      "show_button": false,
+      "seo_title": "",
+      "seo_description": "Technology insights and company news from The Software Engineers Ltd.",
+      "noindex": false,
+      "order_no": 13,
+      "status": true,
+      "id": 13
     }
   ],
   "page_sections": [
@@ -6259,7 +7153,7 @@
     {
       "id": 29,
       "page_id": 11,
-      "title": "ERP Software",
+      "title": "Project introduction",
       "section_type": "project-detail:0",
       "content_type": "template",
       "html": "<section class=\"tse-solution-hero\" style=\"--solution-color:#2563eb;--solution-accent:#0ea5e9\">\n<div class=\"container\">\n<nav aria-label=\"Breadcrumb\" class=\"breadcrumb-line tse-solution-crumb\">\n<a href=\"/\">Home</a><i class=\"bi bi-chevron-right\"></i>\n<a href=\"/projects\">Projects</a><i class=\"bi bi-chevron-right\"></i>\n<span aria-current=\"page\">ERP</span>\n</nav>\n<div class=\"row g-5 align-items-center\">\n<div class=\"col-lg-6\">\n<div class=\"tse-solution-hero-copy reveal\">\n<div class=\"tse-solution-category\"><i class=\"bi bi-grid-1x2\"></i>Enterprise Resource Planning</div>\n<h1>ERP Software</h1>\n<h2>One connected view of your entire business.</h2>\n<p>Unify finance, procurement, inventory, sales and operations in a modular enterprise platform.</p>\n<div aria-label=\"Related services\" class=\"tse-project-service-links\"><a href=\"/services/custom-software-development\">Custom Software Development</a><a href=\"/services/business-automation\">Business Process Automation</a><a href=\"/services/web-platform-development\">Web Platforms &amp; Digital Experiences</a></div><div class=\"tse-solution-audience\"><i class=\"bi bi-people\"></i><span>Designed for growing companies and multi-department organizations</span></div>\n<div class=\"tse-solution-actions\">\n<a class=\"btn btn-primary-tse\" href=\"/contact\">Request a Demo <i class=\"bi bi-arrow-up-right\"></i></a>\n<a class=\"btn btn-ghost-tse\" href=\"#solution-features\">Explore Features <i class=\"bi bi-arrow-down\"></i></a>\n</div>\n</div>\n</div>\n<div class=\"col-lg-6\">\n<figure class=\"tse-solution-hero-visual reveal\">\n<div class=\"tse-solution-image-wrap\"><img alt=\"Illustrative ERP Software dashboard interface\" fetchpriority=\"high\" height=\"760\" src=\"/assets/images/projects/erp/overview.svg\" width=\"1200\"/></div>\n<figcaption><i class=\"bi bi-stars\"></i> Concept interface preview — actual screens vary by implementation</figcaption>\n</figure>\n</div>\n</div>\n</div>\n</section>",
@@ -6280,7 +7174,7 @@
     {
       "id": 30,
       "page_id": 11,
-      "title": "tse-solution-subnav",
+      "title": "Project section navigation",
       "section_type": "project-detail:1",
       "content_type": "template",
       "html": "<nav aria-label=\"Solution page sections\" class=\"tse-solution-subnav\">\n<div class=\"container tse-solution-subnav-inner\">\n<a href=\"#solution-overview\">Overview</a>\n<a href=\"#solution-features\">Core Modules</a>\n<a href=\"#solution-interface\">Interface Preview</a>\n<a href=\"#solution-capabilities\">Capabilities</a>\n<a href=\"#solution-technology\">Technology</a>\n<a href=\"#solution-delivery\">Delivery</a>\n</div>\n</nav>",
@@ -6301,7 +7195,7 @@
     {
       "id": 31,
       "page_id": 11,
-      "title": "About ERP",
+      "title": "Project overview",
       "section_type": "project-detail:2",
       "content_type": "template",
       "html": "<section class=\"section tse-solution-overview\" id=\"solution-overview\">\n<div class=\"container\">\n<div class=\"row align-items-center g-5\">\n<div class=\"col-lg-6 order-lg-2\">\n<div class=\"tse-solution-section-copy reveal\"><span class=\"eyebrow\"><span></span>THE SOLUTION AT A GLANCE</span><h2>About ERP</h2><p class=\"tse-solution-lead\">Bring disconnected departments onto one dependable operational system. An ERP solution helps teams work from consistent records, coordinate approvals and view the state of the business without chasing multiple spreadsheets.</p><div class=\"tse-solution-checks\">\n<div><i class=\"bi bi-check-circle-fill\"></i><span>A single source of operational information</span></div><div><i class=\"bi bi-check-circle-fill\"></i><span>Better visibility across departments</span></div><div><i class=\"bi bi-check-circle-fill\"></i><span>Consistent approvals and accountability</span></div><div><i class=\"bi bi-check-circle-fill\"></i><span>A foundation for future integrations</span></div> </div></div>\n</div>\n<div class=\"col-lg-6 order-lg-1\"><figure class=\"tse-solution-visual-card reveal\"><img alt=\"Illustrative workspace view for ERP Software\" height=\"760\" loading=\"lazy\" src=\"/assets/images/projects/erp/workspace.svg\" width=\"1200\"/><figcaption>One connected workspace, illustrated</figcaption></figure></div>\n</div>\n</div>\n</section>",
@@ -6322,7 +7216,7 @@
     {
       "id": 32,
       "page_id": 11,
-      "title": "A connected set of capabilities.",
+      "title": "Why choose this solution",
       "section_type": "project-detail:3",
       "content_type": "template",
       "html": "<section class=\"section tse-solution-modules section-tint\" id=\"solution-features\">\n<div class=\"container\">\n<div class=\"section-heading reveal\"><span class=\"eyebrow\"><span></span>FEATURED SOLUTIONS &amp; MODULES</span><h2>A connected set of capabilities.</h2><p>Explore the areas that can be configured for your team, processes and business priorities.</p></div>\n<div class=\"row g-4\">\n<div class=\"col-md-6 col-xl-4\"><article class=\"tse-solution-module reveal\">\n<div class=\"tse-solution-module-icon\"><i class=\"bi bi-cash-stack\"></i></div>\n<span class=\"tse-module-number\">01</span>\n<h3>Financial Management</h3><p>Manage ledgers, receivables, payments and financial summaries.</p>\n</article></div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"tse-solution-module reveal\">\n<div class=\"tse-solution-module-icon\"><i class=\"bi bi-bag-check\"></i></div>\n<span class=\"tse-module-number\">02</span>\n<h3>Procurement</h3><p>Run purchase requests, approvals, purchase orders and vendor records.</p>\n</article></div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"tse-solution-module reveal\">\n<div class=\"tse-solution-module-icon\"><i class=\"bi bi-box-seam\"></i></div>\n<span class=\"tse-module-number\">03</span>\n<h3>Inventory Control</h3><p>Track stock movement, warehouses, reorder needs and transfers.</p>\n</article></div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"tse-solution-module reveal\">\n<div class=\"tse-solution-module-icon\"><i class=\"bi bi-cart-check\"></i></div>\n<span class=\"tse-module-number\">04</span>\n<h3>Sales Operations</h3><p>Connect customer quotations, orders and billing activity.</p>\n</article></div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"tse-solution-module reveal\">\n<div class=\"tse-solution-module-icon\"><i class=\"bi bi-shield-lock\"></i></div>\n<span class=\"tse-module-number\">05</span>\n<h3>Role &amp; Approval Setup</h3><p>Set permissions, review stages and responsibility by department.</p>\n</article></div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"tse-solution-module reveal\">\n<div class=\"tse-solution-module-icon\"><i class=\"bi bi-bar-chart-line\"></i></div>\n<span class=\"tse-module-number\">06</span>\n<h3>Management Reporting</h3><p>Explore consolidated operational indicators and drill-down reports.</p>\n</article></div>\n</div>\n</div>\n</section>",
@@ -6343,7 +7237,7 @@
     {
       "id": 33,
       "page_id": 11,
-      "title": "Explore the product experience.",
+      "title": "Interactive modules and interface previews",
       "section_type": "project-detail:4",
       "content_type": "template",
       "html": "<section class=\"section tse-solution-showcase\" id=\"solution-interface\">\n<div class=\"container\">\n<div class=\"section-heading reveal\"><span class=\"eyebrow\"><span></span>A CLOSER LOOK</span><h2>Explore the product experience.</h2><p>Switch between sample interface views to see how information can be organized across the solution.</p></div>\n<div aria-label=\"ERP interface preview\" class=\"tse-solution-tabs reveal\" role=\"tablist\">\n<button aria-controls=\"product-panel-0\" aria-selected=\"true\" class=\"tse-solution-tab is-active\" data-shot-tab=\"0\" id=\"product-tab-0\" role=\"tab\" tabindex=\"0\" type=\"button\"><span>01</span>Command Center</button>\n<button aria-controls=\"product-panel-1\" aria-selected=\"false\" class=\"tse-solution-tab\" data-shot-tab=\"1\" id=\"product-tab-1\" role=\"tab\" tabindex=\"-1\" type=\"button\"><span>02</span>Operations Workspace</button>\n<button aria-controls=\"product-panel-2\" aria-selected=\"false\" class=\"tse-solution-tab\" data-shot-tab=\"2\" id=\"product-tab-2\" role=\"tab\" tabindex=\"-1\" type=\"button\"><span>03</span>Business Reporting</button>\n</div>\n<div class=\"tse-solution-gallery reveal\">\n<div aria-labelledby=\"product-tab-0\" class=\"tse-solution-gallery-panel is-active\" id=\"product-panel-0\" role=\"tabpanel\">\n<div class=\"tse-solution-gallery-media\"><img alt=\"Illustrative Command Center interface for ERP\" height=\"760\" loading=\"lazy\" src=\"/assets/images/projects/erp/overview.svg\" width=\"1200\"/></div>\n<div class=\"tse-solution-gallery-description\"><div><span>SCREEN 01 / 03</span><h3>Command Center</h3><p>A high-level picture of operational activity, key tasks and trends.</p></div><small>Illustrative UI — not an actual client system screenshot</small></div>\n</div>\n<div aria-labelledby=\"product-tab-1\" class=\"tse-solution-gallery-panel\" hidden=\"\" id=\"product-panel-1\" role=\"tabpanel\">\n<div class=\"tse-solution-gallery-media\"><img alt=\"Illustrative Operations Workspace interface for ERP\" height=\"760\" loading=\"lazy\" src=\"/assets/images/projects/erp/workspace.svg\" width=\"1200\"/></div>\n<div class=\"tse-solution-gallery-description\"><div><span>SCREEN 02 / 03</span><h3>Operations Workspace</h3><p>Structured records, approvals and module-specific work queues.</p></div><small>Illustrative UI — not an actual client system screenshot</small></div>\n</div>\n<div aria-labelledby=\"product-tab-2\" class=\"tse-solution-gallery-panel\" hidden=\"\" id=\"product-panel-2\" role=\"tabpanel\">\n<div class=\"tse-solution-gallery-media\"><img alt=\"Illustrative Business Reporting interface for ERP\" height=\"760\" loading=\"lazy\" src=\"/assets/images/projects/erp/reports.svg\" width=\"1200\"/></div>\n<div class=\"tse-solution-gallery-description\"><div><span>SCREEN 03 / 03</span><h3>Business Reporting</h3><p>Track department performance and investigate the underlying data.</p></div><small>Illustrative UI — not an actual client system screenshot</small></div>\n</div>\n</div>\n</div>\n</section>",
@@ -6364,7 +7258,7 @@
     {
       "id": 34,
       "page_id": 11,
-      "title": "Designed around the work behind the screen.",
+      "title": "Advanced capabilities",
       "section_type": "project-detail:5",
       "content_type": "template",
       "html": "<section class=\"section tse-solution-stories section-tint\" id=\"solution-capabilities\">\n<div class=\"container\">\n<div class=\"tse-solution-stories-heading text-center reveal\"><span class=\"eyebrow\"><span></span>BUILT FOR DAY-TO-DAY OPERATIONS</span><h2>Designed around the work behind the screen.</h2><p>Useful software connects clear interfaces with practical processes, governance and actionable information.</p></div>\n<div class=\"row g-5 align-items-center tse-solution-story\">\n<div class=\"col-lg-6\"><figure class=\"tse-solution-visual-card reveal\"><img alt=\"Illustration of Connect the moving parts\" height=\"760\" loading=\"lazy\" src=\"/assets/images/projects/erp/workspace.svg\" width=\"1200\"/><figcaption>Connect the moving parts — concept illustration</figcaption></figure></div>\n<div class=\"col-lg-6\"><div class=\"tse-solution-story-copy reveal\"><span class=\"tse-story-number\">01 / WHY IT MATTERS</span><h3>Connect the moving parts</h3><p>Finance, purchasing, stock and sales can share the same reference data. This reduces re-entry and provides a clearer view of day-to-day activity.</p><ul><li><i class=\"bi bi-arrow-right-circle-fill\"></i>Shared master data</li><li><i class=\"bi bi-arrow-right-circle-fill\"></i>Configurable process routes</li><li><i class=\"bi bi-arrow-right-circle-fill\"></i>Cross-module visibility</li></ul></div></div>\n</div>\n<div class=\"row g-5 align-items-center tse-solution-story tse-solution-story-reverse\">\n<div class=\"col-lg-6 order-lg-2\"><figure class=\"tse-solution-visual-card reveal\"><img alt=\"Illustration of Make decisions with better context\" height=\"760\" loading=\"lazy\" src=\"/assets/images/projects/erp/reports.svg\" width=\"1200\"/><figcaption>Make decisions with better context — concept illustration</figcaption></figure></div>\n<div class=\"col-lg-6 order-lg-1\"><div class=\"tse-solution-story-copy reveal\"><span class=\"tse-story-number\">02 / WHY IT MATTERS</span><h3>Make decisions with better context</h3><p>Dashboards and detailed reports help managers follow changes, identify bottlenecks and take action with supporting information.</p><ul><li><i class=\"bi bi-arrow-right-circle-fill\"></i>Actionable dashboards</li><li><i class=\"bi bi-arrow-right-circle-fill\"></i>Role-sensitive reporting</li><li><i class=\"bi bi-arrow-right-circle-fill\"></i>Traceable activity history</li></ul></div></div>\n</div>\n</div>\n</section>",
@@ -6385,7 +7279,7 @@
     {
       "id": 35,
       "page_id": 11,
-      "title": "Built on a flexible technical foundation.",
+      "title": "Analytical insights and technology",
       "section_type": "project-detail:6",
       "content_type": "template",
       "html": "<section class=\"section tse-solution-tech\" id=\"solution-technology\">\n<div class=\"container\">\n<div class=\"row g-4 align-items-start\">\n<div class=\"col-lg-4\"><div class=\"tse-solution-tech-intro reveal\"><span class=\"eyebrow\"><span></span>TECHNOLOGY &amp; ARCHITECTURE</span><h2>Built on a flexible technical foundation.</h2><p>A representative technology stack shows possible frontend, backend, data and integration choices. The final stack should be confirmed during technical assessment.</p><span class=\"tse-tech-disclaimer\"><i class=\"bi bi-info-circle\"></i> Reference options, not verified technologies from a delivered client project.</span></div></div>\n<div class=\"col-lg-8\"><div class=\"row g-3\">\n<div class=\"col-md-6\"><article class=\"tse-solution-tech-card reveal\"><div class=\"tse-tech-card-header\"><span><i class=\"bi bi-window-stack\"></i></span><h3>Frontend</h3></div><div class=\"tse-tech-tags\"><span>React</span><span>TypeScript</span><span>Bootstrap</span></div></article></div>\n<div class=\"col-md-6\"><article class=\"tse-solution-tech-card reveal\"><div class=\"tse-tech-card-header\"><span><i class=\"bi bi-hdd-network\"></i></span><h3>Backend</h3></div><div class=\"tse-tech-tags\"><span>Laravel / PHP</span><span>REST APIs</span><span>Queue workers</span></div></article></div>\n<div class=\"col-md-6\"><article class=\"tse-solution-tech-card reveal\"><div class=\"tse-tech-card-header\"><span><i class=\"bi bi-database\"></i></span><h3>Data</h3></div><div class=\"tse-tech-tags\"><span>PostgreSQL / MySQL</span><span>Redis cache</span><span>Backup strategy</span></div></article></div>\n<div class=\"col-md-6\"><article class=\"tse-solution-tech-card reveal\"><div class=\"tse-tech-card-header\"><span><i class=\"bi bi-plug\"></i></span><h3>Integration</h3></div><div class=\"tse-tech-tags\"><span>Accounting APIs</span><span>Payment gateways</span><span>ERP integrations</span></div></article></div>\n</div></div>\n</div>\n</div>\n</section>",
@@ -6406,7 +7300,7 @@
     {
       "id": 36,
       "page_id": 11,
-      "title": "From business requirements to a working solution.",
+      "title": "Client deployments",
       "section_type": "project-detail:7",
       "content_type": "template",
       "html": "<section class=\"section section-tint tse-solution-delivery\" id=\"solution-delivery\">\n<div class=\"container\">\n<div class=\"section-heading reveal\"><span class=\"eyebrow\"><span></span>IMPLEMENTATION APPROACH</span><h2>From business requirements to a working solution.</h2><p>A practical delivery path keeps stakeholders involved as the software is scoped, built and introduced.</p></div>\n<div class=\"row g-4 tse-solution-steps\">\n<div class=\"col-md-6 col-xl-3\"><article class=\"tse-solution-step reveal\"><span>01</span><h3>Map departments and business rules</h3><p>Clarify users, objectives and success criteria.</p></article></div><div class=\"col-md-6 col-xl-3\"><article class=\"tse-solution-step reveal\"><span>02</span><h3>Configure core modules and access roles</h3><p>Translate agreed needs into tested workflows.</p></article></div><div class=\"col-md-6 col-xl-3\"><article class=\"tse-solution-step reveal\"><span>03</span><h3>Migrate and validate operational data</h3><p>Validate data, integrations, security and usability.</p></article></div><div class=\"col-md-6 col-xl-3\"><article class=\"tse-solution-step reveal\"><span>04</span><h3>Launch, train users and improve</h3><p>Support adoption and continuous improvement.</p></article></div> </div>\n</div>\n</section>",
@@ -6427,11 +7321,11 @@
     {
       "id": 37,
       "page_id": 11,
-      "title": "Related business solutions.",
+      "title": "Related solutions",
       "section_type": "project-detail:8",
       "content_type": "template",
       "html": "<section class=\"section tse-solution-related\"><div class=\"container\">\n<div class=\"section-heading reveal\"><span class=\"eyebrow\"><span></span>EXPLORE MORE</span><h2>Related business solutions.</h2><p>Explore other platforms that can complement your requirements.</p></div>\n<div class=\"row g-4\">\n<div class=\"col-md-6 col-xl-4\"><article class=\"project-card reveal\" data-category=\"people\">\n<a aria-label=\"View HRM &amp; Payroll details\" class=\"project-img\" href=\"/projects/hrm\"><img alt=\"Illustration of HRM &amp; Payroll\" loading=\"lazy\" src=\"/assets/images/projects/hrm/overview.svg\"/><span class=\"img-arrow\"><i class=\"bi bi-arrow-up-right\"></i></span></a>\n<div class=\"project-content\"><span class=\"project-tag\">Human Resource Management</span><h3><a href=\"/projects/hrm\">HRM &amp; Payroll</a></h3><p>Simplify employee records, attendance, leave, payroll and performance workflows.</p><a class=\"inline-link\" href=\"/projects/hrm\">View Project Details <i class=\"bi bi-arrow-right\"></i></a></div>\n</article>\n</div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"project-card reveal\" data-category=\"business\">\n<a aria-label=\"View CRM Platform details\" class=\"project-img\" href=\"/projects/crm\"><img alt=\"Illustration of CRM Platform\" loading=\"lazy\" src=\"/assets/images/projects/crm/overview.svg\"/><span class=\"img-arrow\"><i class=\"bi bi-arrow-up-right\"></i></span></a>\n<div class=\"project-content\"><span class=\"project-tag\">Customer Relationship Management</span><h3><a href=\"/projects/crm\">CRM Platform</a></h3><p>Manage leads, opportunities, accounts, follow-ups and customer service in one shared workspace.</p><a class=\"inline-link\" href=\"/projects/crm\">View Project Details <i class=\"bi bi-arrow-right\"></i></a></div>\n</article>\n</div>\n<div class=\"col-md-6 col-xl-4\"><article class=\"project-card reveal\" data-category=\"operations\">\n<a aria-label=\"View Inventory Management details\" class=\"project-img\" href=\"/projects/inventory\"><img alt=\"Illustration of Inventory Management\" loading=\"lazy\" src=\"/assets/images/projects/inventory/overview.svg\"/><span class=\"img-arrow\"><i class=\"bi bi-arrow-up-right\"></i></span></a>\n<div class=\"project-content\"><span class=\"project-tag\">Stock &amp; Supply Chain</span><h3><a href=\"/projects/inventory\">Inventory Management</a></h3><p>Control stock, warehouses, purchases, transfers and inventory movement with real-time visibility.</p><a class=\"inline-link\" href=\"/projects/inventory\">View Project Details <i class=\"bi bi-arrow-right\"></i></a></div>\n</article>\n</div>\n</div>\n<div class=\"text-center mt-5\"><a class=\"tse-solution-all-link\" href=\"/projects\">View all solutions <i class=\"bi bi-arrow-up-right\"></i></a></div>\n</div></section>",
-      "order_no": 9,
+      "order_no": 11,
       "status": true,
       "subtitle": "",
       "dynamic_module_id": null,
@@ -6448,11 +7342,11 @@
     {
       "id": 38,
       "page_id": 11,
-      "title": "Ready to discuss ERP for your organization?",
+      "title": "Project enquiry",
       "section_type": "project-detail:9",
       "content_type": "template",
       "html": "<section class=\"cta-section\"><div class=\"container\"><div class=\"cta-inner reveal\"><div><span class=\"eyebrow\"><span></span>LET'S BUILD BETTER</span><h2>Ready to discuss ERP for your organization?</h2><p>Share your requirements and we can explore the right modules, integration approach and delivery plan together.</p></div><a class=\"btn btn-white\" href=\"/contact\">Discuss Your Project <i class=\"bi bi-arrow-up-right\"></i></a></div></div></section>",
-      "order_no": 10,
+      "order_no": 12,
       "status": true,
       "subtitle": "",
       "dynamic_module_id": null,
@@ -6465,6 +7359,153 @@
       "elements": [],
       "item_selector": "",
       "bindings": []
+    },
+    {
+      "page_id": 11,
+      "title": "Demo video",
+      "subtitle": "",
+      "section_type": "project-detail:10",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 9,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 39
+    },
+    {
+      "page_id": 11,
+      "title": "Resources",
+      "subtitle": "",
+      "section_type": "project-detail:11",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 10,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 40
+    },
+    {
+      "page_id": 12,
+      "title": "Featured News",
+      "subtitle": "",
+      "section_type": "news:1",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 2,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 41
+    },
+    {
+      "page_id": 12,
+      "title": "All News & Insights",
+      "subtitle": "",
+      "section_type": "news:2",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 3,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 42
+    },
+    {
+      "page_id": 13,
+      "title": "News article",
+      "subtitle": "",
+      "section_type": "news-detail:0",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 1,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 43
+    },
+    {
+      "page_id": 13,
+      "title": "Event gallery",
+      "subtitle": "",
+      "section_type": "news-detail:1",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 2,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 44
+    },
+    {
+      "page_id": 13,
+      "title": "Related News & Insights",
+      "subtitle": "",
+      "section_type": "news-detail:2",
+      "content_type": "template",
+      "html": "",
+      "dynamic_module_id": null,
+      "conditions": [],
+      "sorts": [],
+      "limit_count": null,
+      "mapping": {},
+      "styles": {},
+      "show_heading": false,
+      "order_no": 3,
+      "status": true,
+      "elements": [],
+      "item_selector": "",
+      "bindings": [],
+      "id": 45
     }
   ],
   "website_menus": [
@@ -6636,11 +7677,13 @@
       ],
       "address": "House 6, Road 2, Block D, Banasree, Rampura, Dhaka 1218, Bangladesh",
       "map_location": "House 6, Road 2, Block D, Banasree, Rampura, Dhaka 1218, Bangladesh",
-      "notification_email": "infos@tsebd.com",
+      "notification_email": "info@tsebd.com",
       "seo_description": "Custom software, ERP, HRM and payroll, attendance management, mobile applications and digital solutions in Bangladesh.",
       "order_no": 1,
       "status": true,
-      "site_url": "https://tsebd.com/"
+      "site_url": "https://tsebd.com/",
+      "whatsapp_number": "",
+      "whatsapp_message": "Hello TSE, I would like to discuss a software solution for my business."
     }
   ],
   "layout_settings": [
@@ -6690,6 +7733,10 @@
               [
                 "Contact Us",
                 "contact"
+              ],
+              [
+                "News & Insights",
+                "news"
               ]
             ]
           },
@@ -6834,5 +7881,906 @@
   "chat_messages": [],
   "enquiries": [],
   "login_logs": [],
-  "page_views": []
+  "page_views": [],
+  "news": [
+    {
+      "id": 1,
+      "title": "ERP readiness: connecting the right business processes",
+      "slug": "erp-readiness",
+      "category": "Technology Insight",
+      "excerpt": "Before selecting an ERP, map the business processes and data that need to work together.",
+      "description": "<p>Before selecting an ERP, map the business processes and data that need to work together.</p><h2>What to consider</h2><p>Start with finance, procurement, inventory and sales. Identify shared master data, approval routes and reporting needs.</p><h2>Planning the next step</h2><p>Agree on scope, ownership and data quality before migration. A phased rollout and user acceptance testing can help teams adopt new workflows.</p>",
+      "image": "hero/tse-business-automation.jpg",
+      "tags": [
+        "ERP",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": true,
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 2,
+      "title": "A practical guide to HRM and attendance digitization",
+      "slug": "hrm-attendance",
+      "category": "Technology Insight",
+      "excerpt": "Attendance, leave and payroll work best when they share reliable employee records.",
+      "description": "<p>Attendance, leave and payroll work best when they share reliable employee records.</p><h2>What to consider</h2><p>Define attendance rules, shift schedules, leave balances and approval responsibilities. Review how devices and payroll systems exchange data.</p><h2>Planning the next step</h2><p>Establish access permissions, exception handling and employee-facing communication before introducing new processes.</p>",
+      "image": "hero/tse-custom-software.jpg",
+      "tags": [
+        "HRM",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 3,
+      "title": "Designing mobile-first business applications",
+      "slug": "mobile-first",
+      "category": "Technology Insight",
+      "excerpt": "Mobile software should make everyday tasks easier, not simply shrink a desktop screen.",
+      "description": "<p>Mobile software should make everyday tasks easier, not simply shrink a desktop screen.</p><h2>What to consider</h2><p>Identify essential tasks, network conditions and accessibility needs. Design clear workflows with useful feedback and predictable navigation.</p><h2>Planning the next step</h2><p>Test real devices and realistic operating conditions, including intermittent connectivity when applicable.</p>",
+      "image": "hero/tse-mobile-apps.jpg",
+      "tags": [
+        "Mobile Apps",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 4,
+      "title": "Where workflow automation can add business value",
+      "slug": "workflow-automation",
+      "category": "Technology Insight",
+      "excerpt": "Start with repeated work that has clear rules and measurable outcomes.",
+      "description": "<p>Start with repeated work that has clear rules and measurable outcomes.</p><h2>What to consider</h2><p>Map the existing process, handoffs and approval decisions. Identify exceptions and define where human judgment remains necessary.</p><h2>Planning the next step</h2><p>Measure turnaround time and error rates before and after a pilot; avoid promising gains without baseline evidence.</p>",
+      "image": "hero/tse-business-automation.jpg",
+      "tags": [
+        "Automation",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 5,
+      "title": "Building a dependable web platform",
+      "slug": "secure-web-platforms",
+      "category": "Technology Insight",
+      "excerpt": "A dependable platform balances usability, security and maintainability.",
+      "description": "<p>A dependable platform balances usability, security and maintainability.</p><h2>What to consider</h2><p>Plan identity, permissions, data validation, backups and monitoring alongside the interface.</p><h2>Planning the next step</h2><p>Use staged releases and test recovery procedures to reduce operational risk.</p>",
+      "image": "hero/tse-web-platforms.jpg",
+      "tags": [
+        "Web Platforms",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 5,
+      "status": true
+    },
+    {
+      "id": 6,
+      "title": "Software handover: a checklist for lasting ownership",
+      "slug": "software-handover-checklist",
+      "category": "Technology Insight",
+      "excerpt": "A good handover transfers knowledge as well as software.",
+      "description": "<p>A good handover transfers knowledge as well as software.</p><h2>What to consider</h2><p>Prepare source code, deployment instructions, data dictionaries, credentials transfer procedures and test evidence.</p><h2>Planning the next step</h2><p>Agree on support responsibilities, train administrators and verify recovery procedures with the receiving team.</p>",
+      "image": "hero/tse-custom-software.jpg",
+      "tags": [
+        "Delivery",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 6,
+      "status": true
+    },
+    {
+      "id": 7,
+      "title": "Planning a reliable data migration",
+      "slug": "data-migration-planning",
+      "category": "Technology Insight",
+      "excerpt": "A successful migration begins with an inventory of data, ownership and quality.",
+      "description": "<p>A successful migration begins with an inventory of data, ownership and quality.</p><h2>What to consider</h2><p>Identify source systems, required fields and validation rules. Plan test migrations and reconciliation before cutover.</p><h2>Planning the next step</h2><p>Prepare a rollback plan and verify representative records with business users.</p>",
+      "image": "hero/tse-custom-software.jpg",
+      "tags": [
+        "Data Migration",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 7,
+      "status": true
+    },
+    {
+      "id": 8,
+      "title": "Choosing useful business dashboard KPIs",
+      "slug": "dashboard-kpi-design",
+      "category": "Technology Insight",
+      "excerpt": "Start from business questions rather than filling a dashboard with charts.",
+      "description": "<p>Start from business questions rather than filling a dashboard with charts.</p><h2>What to consider</h2><p>Define each metric, its data source, refresh cadence and owner. Keep the dashboard focused on actionable information.</p><h2>Planning the next step</h2><p>Validate the figures with the teams responsible for the underlying process.</p>",
+      "image": "hero/tse-business-automation.jpg",
+      "tags": [
+        "Analytics",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 8,
+      "status": true
+    },
+    {
+      "id": 9,
+      "title": "Security considerations for business software",
+      "slug": "application-security-basics",
+      "category": "Technology Insight",
+      "excerpt": "Security belongs in application design from the start.",
+      "description": "<p>Security belongs in application design from the start.</p><h2>What to consider</h2><p>Review access control, authentication, input validation and sensitive data handling. Plan logging, backups and vulnerability testing.</p><h2>Planning the next step</h2><p>Regularly review permissions and recovery procedures as the application evolves.</p>",
+      "image": "hero/tse-web-platforms.jpg",
+      "tags": [
+        "Security",
+        "Business Software"
+      ],
+      "published_on": "2026-12-10",
+      "image_credit": "Illustrative technology image from the TSE template",
+      "is_featured": false,
+      "order_no": 9,
+      "status": true
+    }
+  ],
+  "news_images": [
+    {
+      "id": 1,
+      "news_id": 1,
+      "title": "Business workflow illustration",
+      "image": "hero/tse-business-automation.jpg",
+      "description": "Editorial illustration from the original template; not a photograph of a company event.",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 2,
+      "news_id": 1,
+      "title": "Example digital workspace illustration",
+      "image": "hero/tse-web-platforms.jpg",
+      "description": "Editorial illustration from the original template; not a photograph of a company event.",
+      "order_no": 2,
+      "status": true
+    }
+  ],
+  "project_capabilities": [
+    {
+      "id": 1,
+      "project_id": 1,
+      "title": "Connect the moving parts",
+      "description": "Finance, purchasing, stock and sales can share the same reference data. This reduces re-entry and provides a clearer view of day-to-day activity. Shared master data · Configurable process routes · Cross-module visibility",
+      "image": "projects/erp/workspace.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 2,
+      "project_id": 1,
+      "title": "Make decisions with better context",
+      "description": "Dashboards and detailed reports help managers follow changes, identify bottlenecks and take action with supporting information. Actionable dashboards · Role-sensitive reporting · Traceable activity history",
+      "image": "projects/erp/reports.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 3,
+      "project_id": 2,
+      "title": "Bring the employee lifecycle together",
+      "description": "Organize recruitment handover, onboarding records, attendance and payroll activity with one set of reference records. Central employee directory · Documented approval history · Consistent employment data",
+      "image": "projects/hrm/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 4,
+      "project_id": 2,
+      "title": "Support HR and employees",
+      "description": "Self-service access and rule-based calculations can reduce routine enquiries and let HR teams focus on higher-value work. Leave and attendance visibility · Payslip delivery · Flexible policy configuration",
+      "image": "projects/hrm/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 5,
+      "project_id": 3,
+      "title": "Keep every customer conversation connected",
+      "description": "A shared account timeline reduces context loss when teams hand off leads or service requests. Contact timeline · Team ownership · Follow-up reminders",
+      "image": "projects/crm/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 6,
+      "project_id": 3,
+      "title": "Build a more predictable sales process",
+      "description": "Pipeline stages, activity views and reporting help teams forecast work and focus on the right next action. Configurable opportunity stages · Pipeline analytics · Task-based follow-through",
+      "image": "projects/crm/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 7,
+      "project_id": 4,
+      "title": "Create traceable stock movement",
+      "description": "Goods receipt, transfers, issue and adjustment actions can be documented with clear responsibilities. Transaction history · Warehouse-level balances · Reason-coded adjustments",
+      "image": "projects/inventory/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 8,
+      "project_id": 4,
+      "title": "Support smarter replenishment",
+      "description": "Use stock summaries, minimum levels and trend views to make purchasing and allocation decisions. Threshold alerts · Movement reporting · Better purchasing context",
+      "image": "projects/inventory/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 9,
+      "project_id": 5,
+      "title": "Keep records structured and reviewable",
+      "description": "Clear account mappings, documentation and authorization rules help finance teams manage daily posting work. Controlled journal entry · Traceable approvals · Consistent references",
+      "image": "projects/accounting/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 10,
+      "project_id": 5,
+      "title": "See financial activity sooner",
+      "description": "Reporting views can bring invoices, expenses and cash movement into one operational picture. Receivables visibility · Budget context · Export-ready reports",
+      "image": "projects/accounting/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 11,
+      "project_id": 6,
+      "title": "Help staff move through checkout",
+      "description": "A focused interface can reduce steps at the counter and connect each sale with the right store and inventory records. Barcode-friendly workflows · Receipt generation · Configurable checkout rules",
+      "image": "projects/pos/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 12,
+      "project_id": 6,
+      "title": "Manage more than one location",
+      "description": "Store-level access, price rules and reports help leaders coordinate outlets without losing local control. Location-wise records · Central product catalog · Consolidated dashboards",
+      "image": "projects/pos/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 13,
+      "project_id": 7,
+      "title": "Turn files into searchable information",
+      "description": "Structured metadata and optional OCR help users locate records without browsing disconnected folders. Metadata-based classification · Searchable document text · Document preview support",
+      "image": "projects/dms/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 14,
+      "project_id": 7,
+      "title": "Protect records throughout their lifecycle",
+      "description": "Role-aware access, version history and review steps make information governance easier to operate. Permission-aware access · Tracked versions · Approval audit history",
+      "image": "projects/dms/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 15,
+      "project_id": 8,
+      "title": "Turn scattered data into shared context",
+      "description": "A defined KPI vocabulary and consistent source mapping help teams discuss decisions using the same information. Data source mapping · KPI definitions · Consistent calculations",
+      "image": "projects/business-intelligence/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 16,
+      "project_id": 8,
+      "title": "Explore what changed and why",
+      "description": "Interactive filtering and drill-down can help users move from a summary signal to an informed next step. Time-based comparisons · Drill-down tables · Role-based report access",
+      "image": "projects/business-intelligence/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 17,
+      "project_id": 9,
+      "title": "Create a customer-friendly storefront",
+      "description": "Simple navigation, responsive product views and thoughtful checkout help buyers complete the journey with confidence. Mobile-first shopping UI · Search and product filters · Clear order experience",
+      "image": "projects/ecommerce/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 18,
+      "project_id": 9,
+      "title": "Make selling easier to operate",
+      "description": "Connect inventory availability, orders, payments and delivery statuses to reduce coordination gaps. Order lifecycle tracking · Promotion management · Fulfillment visibility",
+      "image": "projects/ecommerce/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 19,
+      "project_id": 10,
+      "title": "Make work visible across teams",
+      "description": "Shared workspaces and task ownership make handoffs clearer and reduce fragmented progress updates. Assigned responsibility · Task conversation history · Milestone visibility",
+      "image": "projects/project-management/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 20,
+      "project_id": 10,
+      "title": "Improve planning and review",
+      "description": "Status dashboards and project timelines can help teams focus on dependencies, deadlines and unresolved issues. Timeline planning · Blocker identification · Progress summaries",
+      "image": "projects/project-management/overview.svg",
+      "icon": "bi-lightning-charge",
+      "order_no": 2,
+      "status": true
+    }
+  ],
+  "project_insights": [
+    {
+      "id": 1,
+      "project_id": 1,
+      "title": "Approval turnaround",
+      "description": "Track elapsed time from requisition to approval by department.",
+      "indicator": "Time to approve",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 2,
+      "project_id": 1,
+      "title": "Stock reconciliation",
+      "description": "Compare physical counts with inventory balances and investigate variances.",
+      "indicator": "Inventory variance",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 3,
+      "project_id": 1,
+      "title": "Financial close",
+      "description": "Monitor outstanding reconciliations and journal approvals during closing.",
+      "indicator": "Close progress",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 4,
+      "project_id": 1,
+      "title": "Order fulfilment",
+      "description": "Compare promised delivery dates with actual completion.",
+      "indicator": "On-time delivery",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 5,
+      "project_id": 2,
+      "title": "Attendance accuracy",
+      "description": "Review missing punches, shift exceptions and approved corrections.",
+      "indicator": "Exception rate",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 6,
+      "project_id": 2,
+      "title": "Payroll readiness",
+      "description": "Check approved attendance, deductions and salary inputs before payroll.",
+      "indicator": "Payroll checklist",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 7,
+      "project_id": 2,
+      "title": "Leave utilization",
+      "description": "Compare available leave and planned absences by team.",
+      "indicator": "Leave balance",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 8,
+      "project_id": 2,
+      "title": "Workforce visibility",
+      "description": "Review staffing levels and employee movement over time.",
+      "indicator": "Headcount trend",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 9,
+      "project_id": 3,
+      "title": "Pipeline health",
+      "description": "Review opportunity stage, aging and expected close dates.",
+      "indicator": "Pipeline aging",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 10,
+      "project_id": 3,
+      "title": "Lead response",
+      "description": "Measure the time between new enquiry and first response.",
+      "indicator": "Response time",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 11,
+      "project_id": 3,
+      "title": "Conversion",
+      "description": "Compare qualified leads with won opportunities across channels.",
+      "indicator": "Conversion rate",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 12,
+      "project_id": 3,
+      "title": "Account follow-up",
+      "description": "Identify overdue tasks and unresolved customer requests.",
+      "indicator": "Overdue follow-ups",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 13,
+      "project_id": 4,
+      "title": "Stock accuracy",
+      "description": "Compare stock balances with cycle-count results.",
+      "indicator": "Count variance",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 14,
+      "project_id": 4,
+      "title": "Reorder exposure",
+      "description": "Identify items below agreed reorder points.",
+      "indicator": "Low-stock items",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 15,
+      "project_id": 4,
+      "title": "Inventory turnover",
+      "description": "Compare consumption or sales against average inventory.",
+      "indicator": "Stock turnover",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 16,
+      "project_id": 4,
+      "title": "Aged inventory",
+      "description": "Review slow-moving stock and age bands.",
+      "indicator": "Aging profile",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 17,
+      "project_id": 5,
+      "title": "Receivable aging",
+      "description": "Review overdue balances and collection priorities.",
+      "indicator": "Aging buckets",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 18,
+      "project_id": 5,
+      "title": "Payable obligations",
+      "description": "Track upcoming due dates and approved payment commitments.",
+      "indicator": "Upcoming payments",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 19,
+      "project_id": 5,
+      "title": "Cash visibility",
+      "description": "Review cash inflows, outflows and forecast assumptions.",
+      "indicator": "Cash position",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 20,
+      "project_id": 5,
+      "title": "Financial controls",
+      "description": "Review unmatched transactions and pending approvals.",
+      "indicator": "Open reconciliations",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 21,
+      "project_id": 6,
+      "title": "Sales performance",
+      "description": "Compare transaction volume and revenue by outlet and period.",
+      "indicator": "Sales trend",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 22,
+      "project_id": 6,
+      "title": "Basket analysis",
+      "description": "Review average basket size and frequently purchased items.",
+      "indicator": "Average basket",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 23,
+      "project_id": 6,
+      "title": "Cash reconciliation",
+      "description": "Compare recorded cash receipts and shift closing totals.",
+      "indicator": "Cash variance",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 24,
+      "project_id": 6,
+      "title": "Availability",
+      "description": "Identify frequently sold items with insufficient stock.",
+      "indicator": "Stockout risk",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 25,
+      "project_id": 7,
+      "title": "Document retrieval",
+      "description": "Track whether users can locate approved versions promptly.",
+      "indicator": "Search success",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 26,
+      "project_id": 7,
+      "title": "Approval bottlenecks",
+      "description": "Review documents awaiting review or sign-off.",
+      "indicator": "Pending approvals",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 27,
+      "project_id": 7,
+      "title": "Access governance",
+      "description": "Monitor permission changes and audit records.",
+      "indicator": "Access exceptions",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 28,
+      "project_id": 7,
+      "title": "Retention readiness",
+      "description": "Review files approaching agreed retention milestones.",
+      "indicator": "Retention alerts",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 29,
+      "project_id": 8,
+      "title": "Data freshness",
+      "description": "Check when each reporting source was last updated.",
+      "indicator": "Refresh latency",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 30,
+      "project_id": 8,
+      "title": "KPI coverage",
+      "description": "Review the metrics available against agreed management questions.",
+      "indicator": "KPI completeness",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 31,
+      "project_id": 8,
+      "title": "Data quality",
+      "description": "Monitor missing or inconsistent source values.",
+      "indicator": "Validation failures",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 32,
+      "project_id": 8,
+      "title": "Report adoption",
+      "description": "Compare usage of published reports and dashboards.",
+      "indicator": "Report views",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 33,
+      "project_id": 9,
+      "title": "Purchase funnel",
+      "description": "Measure product views, cart additions and completed orders.",
+      "indicator": "Funnel conversion",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 34,
+      "project_id": 9,
+      "title": "Order fulfilment",
+      "description": "Track orders from payment to dispatch and delivery.",
+      "indicator": "Fulfilment time",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 35,
+      "project_id": 9,
+      "title": "Product availability",
+      "description": "Review popular items and stockout risks.",
+      "indicator": "Availability",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 36,
+      "project_id": 9,
+      "title": "Customer support",
+      "description": "Track unresolved order enquiries and return requests.",
+      "indicator": "Open requests",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    },
+    {
+      "id": 37,
+      "project_id": 10,
+      "title": "Milestone progress",
+      "description": "Compare completed milestones with the approved schedule.",
+      "indicator": "Milestone completion",
+      "icon": "bi-graph-up",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 38,
+      "project_id": 10,
+      "title": "Workload",
+      "description": "Review assigned and overdue tasks by team.",
+      "indicator": "Workload balance",
+      "icon": "bi-speedometer2",
+      "order_no": 2,
+      "status": true
+    },
+    {
+      "id": 39,
+      "project_id": 10,
+      "title": "Risk visibility",
+      "description": "Track open risks, owners and mitigation actions.",
+      "indicator": "Open risks",
+      "icon": "bi-shield-check",
+      "order_no": 3,
+      "status": true
+    },
+    {
+      "id": 40,
+      "project_id": 10,
+      "title": "Delivery health",
+      "description": "Compare actual progress with planned work.",
+      "indicator": "Schedule variance",
+      "icon": "bi-diagram-3",
+      "order_no": 4,
+      "status": true
+    }
+  ],
+  "project_clients": [],
+  "project_resources": [
+    {
+      "id": 1,
+      "project_id": 1,
+      "title": "ERP solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/erp-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 2,
+      "project_id": 2,
+      "title": "HRM solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/hrm-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 3,
+      "project_id": 3,
+      "title": "CRM solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/crm-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 4,
+      "project_id": 4,
+      "title": "Inventory solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/inventory-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 5,
+      "project_id": 5,
+      "title": "Accounting solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/accounting-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 6,
+      "project_id": 6,
+      "title": "POS solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/pos-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 7,
+      "project_id": 7,
+      "title": "DMS solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/dms-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 8,
+      "project_id": 8,
+      "title": "BI solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/business-intelligence-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 9,
+      "project_id": 9,
+      "title": "Commerce solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/ecommerce-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    },
+    {
+      "id": 10,
+      "project_id": 10,
+      "title": "Projects solution brief",
+      "description": "Download an introductory solution overview, core modules and outcome measures.",
+      "kind": "Other",
+      "file": "/assets/resources/project-management-solution-brief.txt",
+      "url": "",
+      "order_no": 1,
+      "status": true
+    }
+  ]
 }

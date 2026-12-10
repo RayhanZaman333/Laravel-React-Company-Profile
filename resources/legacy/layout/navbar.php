@@ -8,5 +8,5 @@
 <?php foreach($CMS_MENUS as $child):if($child['parent_id']!=$item['id'])continue;[$ch,$ct]=tse_link($child); ?><a class="tse-mega-item" href="<?= tse_e($ch) ?>"<?= $ct ?>><span class="tse-mega-icon"><i class="bi <?= tse_e($child['icon']) ?>"></i></span><span><strong><?= tse_e($child['title']) ?></strong><small><?= tse_e($child['description']) ?></small></span><i class="bi bi-arrow-up-right"></i></a><?php endforeach; ?>
 </div></div></div>
 <?php else: ?><a href="<?= tse_e($href) ?>"<?= $target ?> class="<?= $active?'active':'' ?>" <?= $active?'aria-current="page"':'' ?>><?= tse_e($item['title']) ?></a><?php endif;endforeach; ?>
-<?php if($h['show_cta']??true): ?><a class="nav-cta" href="<?= tse_page($h['cta_page']??'contact') ?>"><?= tse_e($h['cta_title']??"Let's Talk") ?> <i class="bi bi-arrow-up-right"></i></a><?php endif; ?>
+<?php if($h['show_cta']??true): ?><a class="nav-cta" href="<?= tse_e(tse_whatsapp()??'#') ?>" <?= tse_whatsapp()?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true" title="WhatsApp number not configured" onclick="return false"' ?>><i class="bi bi-whatsapp"></i> <?= tse_e($h['cta_title']??"Let's Talk") ?> <i class="bi bi-arrow-up-right"></i></a><?php endif; ?>
 </nav></div></header><?php endif; ?>

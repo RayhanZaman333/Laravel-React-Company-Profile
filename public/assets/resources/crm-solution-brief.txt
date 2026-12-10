@@ -1,0 +1,30 @@
+THE SOFTWARE ENGINEERS LTD. | SOLUTION BRIEF
+CRM Platform
+=======================================================
+
+Manage leads, opportunities, accounts, follow-ups and customer service in one shared workspace.
+
+CRM software makes important customer information accessible to the right people. Sales and service teams can track interactions, plan follow-ups and follow opportunities through each stage of the customer journey.
+
+CORE MODULES
+- Lead Management: Capture, qualify and assign incoming prospects.
+- Sales Pipeline: Track opportunities through customizable stages.
+- Accounts & Contacts: Build a searchable history of customer relationships.
+- Activities & Tasks: Schedule follow-ups, reminders and meetings.
+- Service Tickets: Organize customer requests, escalation and resolution.
+- Sales Analytics: Monitor pipeline movement and team activity.
+
+OUTCOMES TO EVALUATE
+- Pipeline health: Review opportunity stage, aging and expected close dates.
+- Lead response: Measure the time between new enquiry and first response.
+- Conversion: Compare qualified leads with won opportunities across channels.
+- Account follow-up: Identify overdue tasks and unresolved customer requests.
+
+REFERENCE TECHNOLOGY OPTIONS
+Frontend: React / Vue, TypeScript, Charts
+Backend: Laravel / Node.js, REST APIs, Background jobs
+Data: PostgreSQL / MySQL, Search indexes, Audit trails
+Integration: Email / SMS, Web forms, Customer support tools
+
+Note: this is an illustrative solution overview, not a verified delivered-project specification, client reference or performance guarantee. Final scope and architecture depend on assessment.
+https://tsebd.com/

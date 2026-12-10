@@ -264,7 +264,7 @@
     shotTabs.forEach((tab, index) => {
       tab.addEventListener('click', () => changeShot(index));
       tab.addEventListener('keydown', event => {
-        if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
+        if (!['ArrowRight', 'ArrowLeft', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(event.key)) return;
         event.preventDefault();
         const target = event.key === 'Home' ? 0 : event.key === 'End' ? shotTabs.length - 1 : index + (event.key === 'ArrowRight' ? 1 : -1);
         changeShot(target, true);

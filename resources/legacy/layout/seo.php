@@ -23,12 +23,13 @@ if (!empty($serviceDetail)) {
 if (!empty($project)) {
     $seoDesc = $project['title'] . ': ' . $project['summary'] . ' Explore modules, interface previews, technology options and delivery approach.';
 }
+if(!empty($newsDetail))$seoDesc=$newsDetail['excerpt'];
 $seoSite = rtrim(tse_setting('site_url','https://tsebd.com/'),'/').'/';
-if(empty($serviceDetail)&&empty($project)&&!empty($CMS_PAGE['seo_description']))$seoDesc=$CMS_PAGE['seo_description'];
+if(empty($serviceDetail)&&empty($project)&&empty($newsDetail)&&!empty($CMS_PAGE['seo_description']))$seoDesc=$CMS_PAGE['seo_description'];
 $seoRoute = ($route ?? 'home') === 'home' ? '' : trim((string)$route, '/');
 $seoUrl = $seoSite . $seoRoute;
 $seoTitle = (($pageTitle ?? '') !== '') ? $pageTitle . ' | ' . tse_name() : tse_name() . ' | Custom Software, Mobile Apps & Digital Platforms';
-if(!empty($CMS_PAGE['seo_title'])&&empty($serviceDetail)&&empty($project))$seoTitle=$CMS_PAGE['seo_title'];
+if(!empty($CMS_PAGE['seo_title'])&&empty($serviceDetail)&&empty($project)&&empty($newsDetail))$seoTitle=$CMS_PAGE['seo_title'];
 $seoImagePath = 'images/hero/tse-custom-software.jpg';
 if (($pageKey ?? '') === 'home') $seoImagePath = 'images/hero/tse-custom-software.jpg';
 if (($pageKey ?? '') === 'clients') $seoImagePath = 'images/hero/tse-web-platforms.jpg';
@@ -37,6 +38,7 @@ if (($pageKey ?? '') === 'contact') $seoImagePath = 'images/hero/tse-mobile-apps
 if (!empty($serviceDetail['banner'])) $seoImagePath = 'images/hero/' . $serviceDetail['banner'];
 if (!empty($project['image'])) $seoImagePath = 'images/' . $project['image'];
 $seoOgImage = $seoSite . 'assets/' . $seoImagePath;
+if(!empty($newsDetail))$seoOgImage=tse_image($newsDetail['image']);
 $schemaOrg = [
     '@type' => 'Organization',
     '@id' => $seoSite . '#organization',
@@ -70,6 +72,7 @@ $schemaWebPage = [
     'primaryImageOfPage' => $seoOgImage
 ];
 $schemaGraph = [$schemaOrg, $schemaWebSite, $schemaWebPage];
+if(!empty($newsDetail))$schemaGraph[]=['@type'=>'Article','headline'=>$newsDetail['title'],'description'=>$newsDetail['excerpt'],'datePublished'=>$newsDetail['published_on'],'image'=>$seoOgImage,'mainEntityOfPage'=>$seoUrl,'author'=>['@id'=>$seoSite.'#organization'],'publisher'=>['@id'=>$seoSite.'#organization']];
 $crumbs = [['name' => 'Home', 'url' => $seoSite]];
 if (!empty($serviceDetail)) {
     $crumbs[] = ['name' => 'Services', 'url' => $seoSite . 'services'];
@@ -77,6 +80,8 @@ if (!empty($serviceDetail)) {
 } elseif (!empty($project)) {
     $crumbs[] = ['name' => 'Projects', 'url' => $seoSite . 'projects'];
     $crumbs[] = ['name' => $project['title'], 'url' => $seoUrl];
+} elseif (!empty($newsDetail)) {
+ $crumbs[]=['name'=>'News & Insights','url'=>tse_page('news')];$crumbs[]=['name'=>$newsDetail['title'],'url'=>$seoUrl];
 } elseif ($seoRoute !== '') {
     $crumbs[] = ['name' => $pageTitle ?: ucwords(str_replace('-', ' ', $seoRoute)), 'url' => $seoUrl];
 }
