@@ -1,6 +1,6 @@
 # TSE CMS — Laravel + React + MySQL
 
-Source-level CMS conversion of the supplied `tse-template.zip`. This package includes the existing design assets, database seed and SQL import, Laravel backend, React administration interface, public React chat and hydrated server-rendered public template. **It is an implementation candidate, not a verified production release.** The build could not be installed against external registries or tested on a running MySQL database in the authoring environment.
+Source-level CMS conversion includes the existing design assets, database seed and SQL import, Laravel backend, React administration interface, public React chat and hydrated server-rendered public template. **It is an implementation candidate, not a verified production release.** The build could not be installed against external registries or tested on a running MySQL database in the authoring environment.
 
 ## Stack
 - Laravel 13 (`^13.0`), PHP 8.3+ (8.4 or 8.5 recommended), Composer 2.
