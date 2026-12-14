@@ -1127,14 +1127,6 @@
         "default": "",
         "email": true
       },
-      "order_no": {
-        "type": "integer",
-        "default": 1
-      },
-      "status": {
-        "type": "bool",
-        "default": true
-      },
       "whatsapp_number": {
         "type": "string",
         "default": ""
@@ -1167,14 +1159,6 @@
       "menu": {
         "type": "json",
         "default": {}
-      },
-      "order_no": {
-        "type": "integer",
-        "default": 1
-      },
-      "status": {
-        "type": "bool",
-        "default": true
       }
     },
     "public": false,

@@ -1,7 +1,7 @@
 <?php
 function tse_base():string{return rtrim(request()->getBaseUrl(),'/');}
 function tse_path(string $path=''):string{return url(ltrim($path,'/'));}
-function tse_page(string $path=''):string {global $CMS_PAGES;$path=trim($path,'/');if($path==='home')$path='';if(isset($CMS_PAGES[$path]))$path=$CMS_PAGES[$path]['slug'];elseif(preg_match('~^(services|projects|news)/(.+)$~',$path,$m)&&isset($CMS_PAGES[$m[1]]))$path=$CMS_PAGES[$m[1]]['slug'].'/'.$m[2];return tse_path($path);}
+function tse_page(string $path=''):string {global $CMS_PAGES;$path=trim($path,'/');if($path==='home'||$path===($CMS_PAGES['home']['slug']??'home'))$path='';if(isset($CMS_PAGES[$path]))$path=$CMS_PAGES[$path]['slug'];elseif(preg_match('~^(services|projects|news)/(.+)$~',$path,$m)&&isset($CMS_PAGES[$m[1]]))$path=$CMS_PAGES[$m[1]]['slug'].'/'.$m[2];return tse_path($path);}
 function tse_asset(string $path):string{
  $path=preg_replace('~^images/(?:hero/|services/)?(/storage/)~','$1',$path);
  if(str_starts_with($path,'/storage/'))return !str_contains($path,'..')&&is_file(public_path(ltrim($path,'/')))?url($path):asset('assets/images/demo-fallback.svg');

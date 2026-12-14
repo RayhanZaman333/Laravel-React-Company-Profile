@@ -14,5 +14,5 @@ class Registry {
  static function authorize(string $p):void{abort_unless(self::can(auth()->user(),$p),403);}
  static function super():bool{return auth()->check()&&DB::table('roles')->where('id',auth()->user()->role_id)->where('slug','superadmin')->exists();}
  static function publicFields(string $k):array{return array_keys(self::get($k)['fields']);}
- static function active(string $k){return (self::model($k))::query()->where('status',1)->orderBy('order_no')->orderBy('id');}
+ static function active(string $k){$q=(self::model($k))::query();return !empty(self::get($k)['singleton'])?$q->orderBy('id'):$q->where('status',1)->orderBy('order_no')->orderBy('id');}
 }

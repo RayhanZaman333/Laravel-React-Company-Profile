@@ -1,4 +1,7 @@
 (() => {
+ const start=()=>{
+ if(window.__TSE_LEGACY_STARTED)return;
+ window.__TSE_LEGACY_STARTED=true;
   'use strict';
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -273,4 +276,7 @@
   }
 
 
+ };
+ if(!document.getElementById('react-public')||window.__TSE_PUBLIC_READY)start();
+ else {document.addEventListener('tse:public-ready',start,{once:true});setTimeout(start,8000);}
 })();

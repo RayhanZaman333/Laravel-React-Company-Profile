@@ -1,0 +1,12 @@
+PASS website_settings excludes record order and status from form metadata
+PASS website_settings has one seed record
+PASS website_settings has a singleton key in fresh SQL
+PASS layout_settings excludes record order and status from form metadata
+PASS layout_settings has one seed record
+PASS layout_settings has a singleton key in fresh SQL
+PASS SQL migration marker matches upgrade migration
+PASS home keeps canonical root URL
+PASS project detail follows configured listing slug
+PASS news detail follows configured listing slug
+PASS built-in page follows configured slug
+PASS custom page uses its stored slug

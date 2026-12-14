@@ -6,17 +6,18 @@
     "build": "vite build"
   },
   "dependencies": {
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
+    "@fortawesome/fontawesome-free": "^7.0.0",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",
     "datatables.net-bs5": "^2.3.0",
     "datatables.net-react": "^1.0.0",
-    "@fortawesome/fontawesome-free": "^7.0.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sweetalert2": "^11.26.27"
   },
   "devDependencies": {
-    "vite": "^8.0.0",
     "@vitejs/plugin-react": "^6.0.0",
-    "laravel-vite-plugin": "^3.2.1"
+    "laravel-vite-plugin": "^3.2.1",
+    "vite": "^8.0.0"
   }
 }
