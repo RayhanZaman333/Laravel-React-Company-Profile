@@ -14,7 +14,7 @@ tse_page_hero('Services', $service['title'], $service['short'], $service['icon']
         <p>From the initial brief through product design and testing, our focus is on building technology that supports clear business goals and stays practical for the people using it.</p>
         <div class="tse-service-detail-actions">
           <a class="btn btn-primary-tse" href="<?= tse_page('contact') ?>">Discuss This Service <i class="bi bi-arrow-up-right"></i></a>
-          <a class="inline-link" href="#service-projects">See Related Projects <i class="bi bi-arrow-right"></i></a>
+          <a class="inline-link" href="#service-projects">See Related Products <i class="bi bi-arrow-right"></i></a>
         </div>
       </div>
       <div class="col-lg-6 reveal">
@@ -81,8 +81,8 @@ tse_page_hero('Services', $service['title'], $service['short'], $service['icon']
           <div class="tse-service-project-slide"><?php tse_project_card($related); ?></div>
         <?php endforeach; ?>
       </div>
-      <div class="tse-service-slider-footer"><span class="tse-slider-position" data-slider-position aria-live="polite"><?= count($relatedProjects) ?> related projects</span><a class="btn btn-primary-tse" href="<?= tse_e(tse_projects_url($slug)) ?>">View All Projects <i class="bi bi-arrow-up-right"></i></a></div>
-    <?php else: ?><p>Explore our complete project catalogue for other solution areas.</p><a class="btn btn-primary-tse" href="<?= tse_page('projects') ?>">View All Projects <i class="bi bi-arrow-up-right"></i></a><?php endif; ?>
+      <div class="tse-service-slider-footer"><span class="tse-slider-position" data-slider-position aria-live="polite"><?= count($relatedProjects) ?> related products</span><a class="btn btn-primary-tse" href="<?= tse_e(tse_projects_url($slug)) ?>">View All Products <i class="bi bi-arrow-up-right"></i></a></div>
+    <?php else: ?><p>Explore our complete project catalogue for other solution areas.</p><a class="btn btn-primary-tse" href="<?= tse_page('projects') ?>">View All Products <i class="bi bi-arrow-up-right"></i></a><?php endif; ?>
   </div>
 </section>
 

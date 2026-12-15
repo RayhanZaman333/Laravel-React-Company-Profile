@@ -10,9 +10,9 @@
     </div>
     <?php $requested = $_GET['service'] ?? ''; $activeService = is_string($requested) && isset($TSE_SERVICES[$requested]) ? $requested : 'All'; ?>
     <div id="project-catalog" class="tse-service-filter-shell">
-      <div class="tse-service-filter-heading"><div><span class="eyebrow"><span></span>EXPLORE BY SERVICE</span><h3>Find your next digital solution.</h3></div><p id="solution-count" aria-live="polite"><?= count($activeService === 'All' ? $TSE_PROJECTS : tse_service_projects($activeService)) ?> projects</p></div>
-      <div class="project-filter tse-product-filters tse-service-filters" role="group" aria-label="Filter projects by service">
-        <?php $categories = ['All'=>['title'=>'All Projects','icon'=>'bi-grid','projects'=>array_column($TSE_PROJECTS,'slug')]] + $TSE_SERVICES; foreach($categories as $key=>$category): $selected=$activeService===$key; ?>
+      <div class="tse-service-filter-heading"><div><span class="eyebrow"><span></span>EXPLORE BY SERVICE</span><h3>Find your next digital solution.</h3></div><p id="solution-count" aria-live="polite"><?= count($activeService === 'All' ? $TSE_PROJECTS : tse_service_projects($activeService)) ?> products</p></div>
+      <div class="project-filter tse-product-filters tse-service-filters" role="group" aria-label="Filter products by service">
+        <?php $categories = ['All'=>['title'=>'All Products','icon'=>'bi-grid','projects'=>array_column($TSE_PROJECTS,'slug')]] + $TSE_SERVICES; foreach($categories as $key=>$category): $selected=$activeService===$key; ?>
           <a href="<?= tse_e(tse_projects_url($key==='All'?'':$key)) ?>" class="filter-btn <?= $selected?'active':'' ?>" data-filter="<?= tse_e($key) ?>" aria-pressed="<?= $selected?'true':'false' ?>" role="button"><i class="bi <?= tse_e($category['icon']) ?>" aria-hidden="true"></i><span><?= tse_e($category['title']) ?></span><small><?= count($category['projects']) ?></small></a>
         <?php endforeach; ?>
       </div>
@@ -37,7 +37,7 @@
                   <span><i class="bi bi-check-circle-fill"></i><?= tse_e(ucfirst($feature)) ?></span>
                 <?php endforeach; ?>
               </div>
-              <a class="btn btn-primary-tse align-self-start" href="<?= tse_page('projects/'.$p['slug']) ?>">View Project Details <i class="bi bi-arrow-up-right"></i></a>
+              <a class="btn btn-primary-tse align-self-start" href="<?= tse_page('projects/'.$p['slug']) ?>">View Product Details <i class="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
